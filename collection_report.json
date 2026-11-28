@@ -1,5 +1,5 @@
 {
-  "total": 661,
+  "total": 674,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1918,6 +1918,97 @@
       "source": "LAW HUB",
       "chars": 6444,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11983",
+      "title": "اللائحة التنفيذية لقانون السجل التجاري – القرار رقم 946 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 7967,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11976",
+      "title": "اللائحة التنفيذية لقانون اعادة تنظيم الازهر والهيئات التى يشملها – القرار رقم 250 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 164306,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11974",
+      "title": "اللائحة التنفيذية لقانون الطرق العامة – القرار رقم 152 لسنة 1970",
+      "source": "LAW HUB",
+      "chars": 4731,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12042",
+      "title": "اللائحة التنفيذية لقانون نقابة المهن التعليمية – القرار رقم 194 لسنة 1969",
+      "source": "LAW HUB",
+      "chars": 52804,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12150",
+      "title": "اللائحة التنفيذية للمركز القومي للبحوث – القرار رقم 410 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 34568,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12109",
+      "title": "اللائحة التنفيذية لقانون النظافة العامة – القرار رقم 134 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 12236,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12024",
+      "title": "اللائحة التنفيذية لقانون تنظيم الوكالة في اعمال الشهر العقاري و التوثيق – القرار رقم 751 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 20016,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12462",
+      "title": "تنفيذ احكام القانون رقم 15 سنة 1963 بحظر تملك الاجانب للاراضى الزراعية وما فى حكمها – القرار رقم 26 لسنة 1965",
+      "source": "LAW HUB",
+      "chars": 805,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12413",
+      "title": "اللائحة التنفيذية لقانون تنظيم مصلحة الشهر العقاري والتوثيق – القرار رقم 65 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 2541,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12421",
+      "title": "اللائحة التنفيذية لقانون التامين والمعاشات لمستخدمي الدولة وعمالها الدائمين – القرار رقم 2 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 41254,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12128",
+      "title": "لائحة بدل السفر ومصاريف الانتقال – القرار رقم 41 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 43741,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12122",
+      "title": "اللائحة الداخلية للنيابة الادارية والمحاكم التاديبية – القرار رقم 1489 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 11928,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11962",
+      "title": "اللائحة التنفيذية لقانون تنظيم الصناعة وتشجيعها – القرار رقم 0 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 6616,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1934,14 +2025,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 629,
+    "LAW HUB": 642,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 629,
+  "catalogSaved": 642,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2041,11 +2132,14 @@
     "legislation_batch_020b1.json",
     "legislation_batch_020b2.json",
     "legislation_batch_020b3.json",
-    "legislation_batch_020b4.json"
+    "legislation_batch_020b4.json",
+    "legislation_batch_020c1.json",
+    "legislation_batch_020c2.json",
+    "legislation_batch_020c3.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 628,
+    "uniquePending": 641,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
