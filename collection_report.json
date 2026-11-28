@@ -1,5 +1,5 @@
 {
-  "total": 548,
+  "total": 549,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1127,6 +1127,13 @@
       "source": "LAW HUB",
       "chars": 2365,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-20049",
+      "title": "قرار الهيئة العامة للرقابة المالية رقم 3350 لسنة 2026 بشأن نموذج العقد الاسترشادي لاقتراض الأوراق المالية بغرض البيع",
+      "source": "LAW HUB",
+      "chars": 16843,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1143,14 +1150,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 516,
+    "LAW HUB": 517,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 516,
+  "catalogSaved": 517,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1219,11 +1226,12 @@
     "legislation_batch_014a9.json",
     "legislation_batch_015a1.json",
     "legislation_batch_015a2.json",
-    "legislation_batch_015a3.json"
+    "legislation_batch_015a3.json",
+    "legislation_batch_016a1.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 515,
+    "uniquePending": 516,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
