@@ -1,5 +1,5 @@
 {
-  "total": 626,
+  "total": 632,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1673,6 +1673,48 @@
       "source": "LAW HUB",
       "chars": 70766,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12237",
+      "title": "اللائحة التنفيذية لقانون تنظيم تداول وبيع الطيور والدواجن الحية وعرضها للبيع – القرار رقم 941 لسنة 2009",
+      "source": "LAW HUB",
+      "chars": 3241,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12180",
+      "title": "اللائحة التنفيذية لقانون الضريبة علي العقارات المبنية – القرار رقم 493 لسنة 2009",
+      "source": "LAW HUB",
+      "chars": 43047,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12146",
+      "title": "اللائحه التنفيذيه لقانون البناء – القرار رقم 144 لسنة 2009",
+      "source": "LAW HUB",
+      "chars": 229950,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12006",
+      "title": "اللائحة التنفيذية لقانون تنظيم الشركات السياحية – القرار رقم 209 لسنة 2009",
+      "source": "LAW HUB",
+      "chars": 18497,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12365",
+      "title": "اللائحه التنفيذيه لقانون انشاء الهيئه القوميه لضمان جودة التعليم والاعتماد – القرار رقم 25 لسنة 2007",
+      "source": "LAW HUB",
+      "chars": 15849,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11979",
+      "title": "اللائحة التنفيذية لباب الخامس من قانون اعادة تنظيم الازهر والهيئات التى يشملها – القرار رقم 2886 لسنة 2007",
+      "source": "LAW HUB",
+      "chars": 20242,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1689,14 +1731,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 594,
+    "LAW HUB": 600,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 594,
+  "catalogSaved": 600,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1786,11 +1828,14 @@
     "legislation_batch_019a1.json",
     "legislation_batch_019a2.json",
     "legislation_batch_019a3.json",
-    "legislation_batch_019a4.json"
+    "legislation_batch_019a4.json",
+    "legislation_batch_019b1.json",
+    "legislation_batch_019b2.json",
+    "legislation_batch_019b3.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 593,
+    "uniquePending": 599,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
