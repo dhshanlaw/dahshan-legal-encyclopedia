@@ -1,5 +1,5 @@
 {
-  "total": 454,
+  "total": 483,
   "added": [
     {
       "id": "lawhub-16481",
@@ -469,6 +469,209 @@
       "source": "LAW HUB",
       "chars": 18125,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11739",
+      "title": "قانون مكافحة المخدرات – القانون رقم 182 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 31711,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12251",
+      "title": "قانون منع احتكار توزيع السلع المنتجة محليا – القانون رقم 241 لسنة 1959",
+      "source": "LAW HUB",
+      "chars": 567,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11544",
+      "title": "قانون عقد العمل البحري – القانون رقم 158 لسنة 1959",
+      "source": "LAW HUB",
+      "chars": 6215,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11468",
+      "title": "قانون بشان حالات واجراءات الطعن امام محكمة النقض – قانون رقم 57 لسنة 1959",
+      "source": "LAW HUB",
+      "chars": 32059,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12460",
+      "title": "قانون انشاء جوائز الدولة للانتاج الفكري ولتشجيع العلوم والعلوم الاجتماعية والفنون والآداب – القانون رقم 37 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 15554,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11967",
+      "title": "قانون تنظيم الصناعة وتشجيعها – القانون رقم 21 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 12254,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11722",
+      "title": "قانون تنظيم النيابة الادارية والمحاكمات التاديبية – القانون رقم 117 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 29770,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11546",
+      "title": "قانون انشاء الهيئة العامة لشئون البترول – القانون رقم 167 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 10717,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11466",
+      "title": "قانون بشأن حالة الطوارئ – القانون رقم 162 لسنة 1958",
+      "source": "LAW HUB",
+      "chars": 19734,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12359",
+      "title": "قانون الاشراف على المساكن الشعبية – القانون رقم 80 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 1799,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12357",
+      "title": "قانون المؤسسة الاقتصادية – القانون رقم 20 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 10169,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12249",
+      "title": "قانون انشاء اذون بريد حكومية – القانون رقم 172 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 2170,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12247",
+      "title": "قانون المراسي وتنظيم الرسو في المياه الداخلية – القانون رقم 130 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 4541,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12245",
+      "title": "قانون انشاء الهيئة المصرية لامتحانات اتمام الدراسة الثانوية المعادلة – القانون رقم 102 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 1241,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11969",
+      "title": "قانون الباعة المتجولين – القانون رقم 33 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 4547,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11617",
+      "title": "قانون البيوع التجارية – القانون رقم 100 لسنة 1957",
+      "source": "LAW HUB",
+      "chars": 16502,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12355",
+      "title": "قانون حظر دخول الدوائر الجمركية بالمواني والمطارات – القانون رقم 354 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 2631,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12332",
+      "title": "قانون انشاء الهيئة الزراعية المصرية – القانون رقم 367 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 5216,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12330",
+      "title": "قانون انشاء الهيئة الزراعية المصرية – القانون رقم 367 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 5249,
+      "duplicate_of": "lawhub-12332"
+    },
+    {
+      "id": "lawhub-12219",
+      "title": "قانون تنظيم مراكز الإصلاح والتأهيل المجتمعي – قانون تنظيم السجون – القانون رقم 396 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 67428,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11690",
+      "title": "قانون اشغال الطرق العامة – القانون رقم 140 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 9014,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11623",
+      "title": "قانون الجمعيات التعاونية – القانون رقم 317 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 33992,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11634",
+      "title": "قانون الرسوم الصحية ورسوم الحجر الصحي – القانون رقم 45 لسنة 1955",
+      "source": "LAW HUB",
+      "chars": 1654,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11632",
+      "title": "قانون اجراءات الحجر الصحي – القانون رقم 44 لسنة 1955",
+      "source": "LAW HUB",
+      "chars": 54444,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11627",
+      "title": "قانون مزاولة مهنة الصيدلة – القانون رقم 127 لسنة 1955",
+      "source": "LAW HUB",
+      "chars": 42276,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11508",
+      "title": "قانون الحجز الإداري – القانون رقم 308 لسنة 1955",
+      "source": "LAW HUB",
+      "chars": 36412,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12134",
+      "title": "قانون مزاولة مهنة التوليد – قانون رقم 481 لسنة 1954",
+      "source": "LAW HUB",
+      "chars": 8869,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11748",
+      "title": "قانون الاسلحة والذخائر – القانون رقم 394 لسنة 1954",
+      "source": "LAW HUB",
+      "chars": 33884,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11700",
+      "title": "قانون مزاولة مهنة الطب – القانون رقم 415 لسنة 1954",
+      "source": "LAW HUB",
+      "chars": 10837,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -476,18 +679,23 @@
       "id": "lawhub-12148",
       "title": "قانون اعادة تنظيم المركز القومي للبحوث – قرار رقم 980 لسنة 1968",
       "reason": "لم يكتمل استخراج النص أو التحقق من تصنيفه"
+    },
+    {
+      "id": "lawhub-12243",
+      "title": "قانون التعريفة الجمركية ورسوم الانتاج – القانون رقم 365 لسنة 1956",
+      "reason": "النص القصير يحيل إلى التعريفة الجمركية؛ يلزم التحقق من الجداول الملحقة"
     }
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 422,
+    "LAW HUB": 451,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
-  "duplicates": 20,
+  "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 422,
+  "catalogSaved": 451,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -541,6 +749,9 @@
     "legislation_batch_012d1.json",
     "legislation_batch_012e1.json",
     "legislation_batch_012f1.json",
-    "legislation_batch_012g1.json"
+    "legislation_batch_012g1.json",
+    "legislation_batch_013a1.json",
+    "legislation_batch_013a2.json",
+    "legislation_batch_013a3.json"
   ]
 }
