@@ -1222,8 +1222,8 @@
     "legislation_batch_015a3.json"
   ],
   "gazetteVerification": {
-    "matched": 5,
-    "uniquePending": 522,
+    "matched": 6,
+    "uniquePending": 521,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
