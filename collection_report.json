@@ -1,193 +1,81 @@
 {
-  "total": 301,
+  "total": 310,
   "added": [
     {
-      "id": "lawhub-11360",
-      "title": "قانون الايداع والقيد المركزى للاوراق المالية – القانون رقم 93 لسنة 2000",
+      "id": "lawhub-12433",
+      "title": "قانون تنظيم طبع المصحف الشريف والاحاديث النبوية – القانون رقم 102 لسنة 1985",
       "source": "LAW HUB",
-      "chars": 29223,
+      "chars": 2654,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12389",
-      "title": "قانون تنظيم الإرشاد بميناء العريش – القانون رقم 87 لسنة 1997",
+      "id": "lawhub-12429",
+      "title": "قانون الاشتراك في نظام المكافأة – القانون رقم 110 لسنة 1985",
       "source": "LAW HUB",
-      "chars": 301,
+      "chars": 732,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12393",
-      "title": "قانون تنظيم الارشاد في مواني الهيئة العامة لمواني البحر الاحمر – القانون رقم 6 لسنة 1995",
+      "id": "lawhub-12105",
+      "title": "قانون تنظيم مزاولة مهنة العلاج الطبيعي – قانون رقم 3 لسنة 1985",
       "source": "LAW HUB",
-      "chars": 6484,
+      "chars": 5640,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12395",
-      "title": "قانون انشاء النقابة العامة للعلاج الطبيعي – القانون رقم 209 لسنة 1994",
+      "id": "lawhub-12437",
+      "title": "قانون جائزة الدولة للابداع الفني – القانون رقم 49 لسنة 1984",
       "source": "LAW HUB",
-      "chars": 25887,
+      "chars": 5773,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11708",
-      "title": "قانون التحكيم فى المواد المدنية والتجارية – القانون رقم 27 لسنة 1994",
+      "id": "lawhub-12435",
+      "title": "قانون شعار جمهورية مصر العربية وخاتمها – القانون رقم 145 لسنة 1984",
       "source": "LAW HUB",
-      "chars": 26160,
+      "chars": 1479,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11704",
-      "title": "قانون البيئة – القانون رقم 4 لسنة 1994",
+      "id": "lawhub-11702",
+      "title": "قانون فرض رسم تنمية الموارد المالية للدولة – القانون رقم 147 لسنة 1984",
       "source": "LAW HUB",
-      "chars": 68007,
+      "chars": 39501,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11399",
-      "title": "قانون الاحوال المدنية – القانون رقم 143 لسنة 1994",
+      "id": "lawhub-11506",
+      "title": "قانون انشاء الاتحاد العام للتعاونيات – القانون رقم 28 لسنة 1984",
       "source": "LAW HUB",
-      "chars": 32207,
+      "chars": 4732,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12397",
-      "title": "قانون مركز تنمية الصادرات المصرية – القانون رقم 22 لسنة 1992",
+      "id": "lawhub-383",
+      "title": "قانون رقم 17 لسنة 1983 بشأن اصدار قانون المحاماة",
       "source": "LAW HUB",
-      "chars": 5987,
+      "chars": 105556,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12130",
-      "title": "قانون الاتحاد المصري لمقاولي التشييد والبناء – القانون رقم 104 لسنة 1992",
+      "id": "lawhub-12445",
+      "title": "قانون اتحاد نقابات المهن الطبية – القانون رقم 13 لسنة 1983",
       "source": "LAW HUB",
-      "chars": 18539,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11552",
-      "title": "قانون سوق المال – القانون رقم 95 لسنة 1992",
-      "source": "LAW HUB",
-      "chars": 101099,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12018",
-      "title": "قانون الوظائف المدنية القيادية في الجهاز الاداري للدولة والقطاع العام – القانون رقم 5 لسنة 1991",
-      "source": "LAW HUB",
-      "chars": 3291,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11987",
-      "title": "قانون محو الامية وتعليم الكبار – القانون رقم 8 لسنة 1991",
-      "source": "LAW HUB",
-      "chars": 15714,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11712",
-      "title": "قانون بشان بعض الاحكام المتعلقة باملاك الدولة الخاصة – القانون رقم 7 لسنة 1991",
-      "source": "LAW HUB",
-      "chars": 6623,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11654",
-      "title": "قانون بشأن الوظائف المدنية القيادية في الجهاز الإداري للدولة والقطاع العام – القانون رقم 5 لسنة 1991",
-      "source": "LAW HUB",
-      "chars": 3294,
-      "duplicate_of": "lawhub-12018"
-    },
-    {
-      "id": "lawhub-11642",
-      "title": "قانون شركات قطاع الأعمال العام – القانون رقم 203 لسنة 1991",
-      "source": "LAW HUB",
-      "chars": 50627,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12401",
-      "title": "قانون الجمعيات التعاونية التعليمية – القانون رقم 1 لسنة 1990",
-      "source": "LAW HUB",
-      "chars": 4514,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12207",
-      "title": "قانون نزع ملكية العقارات للمنفعة العامة – القانون رقم 10 لسنة 1990",
-      "source": "LAW HUB",
-      "chars": 21378,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11591",
-      "title": "قانون التجارة البحرية – القانون رقم 8 لسنة 1990",
-      "source": "LAW HUB",
-      "chars": 122919,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12114",
-      "title": "قانون انشاء صندوق دعم وتمويل المشروعات التعليمية – القانون رقم 227 لسنة 1989",
-      "source": "LAW HUB",
-      "chars": 11668,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11516",
-      "title": "قانون سلامة السفن – القانون رقم 232 لسنة 1989",
-      "source": "LAW HUB",
-      "chars": 15156,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11644",
-      "title": "قانون في شان الشركات العاملة في مجال تلقي الأموال لاستثمارها – قانون رقم 146 لسنة 1988",
-      "source": "LAW HUB",
-      "chars": 19931,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11619",
-      "title": "قانون الجهاز المركزي للمحاسبات – القانون رقم 144 لسنة 1988",
-      "source": "LAW HUB",
-      "chars": 23416,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11514",
-      "title": "قانون خطوط انابيب البترول – القانون رقم 4 لسنة 1988",
-      "source": "LAW HUB",
-      "chars": 3673,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12647",
-      "title": "قانون تحديد المعاملة المالية لرئيس مجلس النواب ورئيس مجلس الوزراء و أعضاء الحكومة والمحافظين ونوابهم – قانون رقم 100 لسنة 1987",
-      "source": "LAW HUB",
-      "chars": 3773,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12407",
-      "title": "قانون انشاء هيئة تنمية واستخدام الطاقة الجديدة والمتجددة – القانون رقم 102 لسنة 1986",
-      "source": "LAW HUB",
-      "chars": 10742,
+      "chars": 17599,
       "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 269,
+    "LAW HUB": 278,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 19,
   "catalogTotal": 745,
-  "catalogSaved": 269,
+  "catalogSaved": 278,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -211,6 +99,8 @@
     "legislation_batch_009d.json",
     "legislation_batch_009e.json",
     "legislation_batch_009g.json",
-    "legislation_batch_009h.json"
+    "legislation_batch_009h.json",
+    "legislation_batch_010a1.json",
+    "legislation_batch_010a2.json"
   ]
 }
