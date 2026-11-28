@@ -1,5 +1,5 @@
 {
-  "total": 377,
+  "total": 387,
   "added": [
     {
       "id": "lawhub-16631",
@@ -266,19 +266,89 @@
       "source": "LAW HUB",
       "chars": 162956,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11486",
+      "title": "قانون بشأن نظام هيئة قناة السويس – القانون رقم 30 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 6190,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11474",
+      "title": "قانون الجنسية المصرية – القانون رقم 26 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 20007,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11402",
+      "title": "قانون الكسب غير المشروع – القانون رقم 62 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 18471,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12468",
+      "title": "قانون انشاء وحدات المقاومة الشعبية – القانون رقم 21 لسنة 1974",
+      "source": "LAW HUB",
+      "chars": 886,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11985",
+      "title": "قانون اتحاد نقابة المهندسين والنقابات الفنية – القانون رقم 68 لسنة 1974",
+      "source": "LAW HUB",
+      "chars": 3207,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12328",
+      "title": "قانون تنظيم صناعة اجهزة اطفاء الحريق وتعبئتها – القانون رقم 58 لسنة 1973",
+      "source": "LAW HUB",
+      "chars": 4952,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11666",
+      "title": "قانون الخدمة العامة للشباب – القانون رقم 76 لسنة 1973",
+      "source": "LAW HUB",
+      "chars": 5579,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11658",
+      "title": "قانون انشاء نقابة المهن الاجتماعية – القانون رقم 45 لسنة 1973",
+      "source": "LAW HUB",
+      "chars": 31291,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11601",
+      "title": "قانون الادارات القانونية بالمؤسسات العامة والهيئات العامة والوحدات التابعة لها – القانون رقم 47 لسنة 1973",
+      "source": "LAW HUB",
+      "chars": 16960,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11328",
+      "title": "قانون المرور – القانون رقم 66 لسنة 1973",
+      "source": "LAW HUB",
+      "chars": 91641,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 345,
+    "LAW HUB": 355,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 345,
+  "catalogSaved": 355,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -319,6 +389,8 @@
     "legislation_batch_011c2.json",
     "legislation_batch_011d1.json",
     "legislation_batch_011d2.json",
-    "legislation_batch_011d3.json"
+    "legislation_batch_011d3.json",
+    "legislation_batch_011e1.json",
+    "legislation_batch_011e2.json"
   ]
 }
