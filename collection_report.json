@@ -1,5 +1,5 @@
 {
-  "total": 446,
+  "total": 454,
   "added": [
     {
       "id": "lawhub-16481",
@@ -413,6 +413,62 @@
       "source": "LAW HUB",
       "chars": 12305,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12259",
+      "title": "قانون حل المحافل البهائية – القانون رقم 263 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 1536,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12257",
+      "title": "قانون الامن والنظام والتاديب في السفن – القانون رقم 167 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 10697,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12255",
+      "title": "قانون انشاء صندوق موازنة اسعار الاسمدة – قانون رقم 164 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 3846,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12253",
+      "title": "قانون المتوطنين وتجنيدهم – القانون رقم 150 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 1382,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11698",
+      "title": "قانون تنظيم تجارة الادوية والكيماويات والمستلزمات الطبية – القانون رقم 212 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 6138,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11542",
+      "title": "قانون الاحصاء والتعداد – القانون رقم 35 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 4080,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12645",
+      "title": "قانون نظام السفر بالسكك الحديدية – قانون رقم 277 لسنة 1959",
+      "source": "LAW HUB",
+      "chars": 8679,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12425",
+      "title": "قانون الدفاع المدني – القانون رقم 148 لسنة 1959",
+      "source": "LAW HUB",
+      "chars": 18125,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -424,14 +480,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 414,
+    "LAW HUB": 422,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 414,
+  "catalogSaved": 422,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -484,6 +540,7 @@
     "legislation_batch_012c1.json",
     "legislation_batch_012d1.json",
     "legislation_batch_012e1.json",
-    "legislation_batch_012f1.json"
+    "legislation_batch_012f1.json",
+    "legislation_batch_012g1.json"
   ]
 }
