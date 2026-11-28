@@ -1,5 +1,5 @@
 {
-  "total": 349,
+  "total": 357,
   "added": [
     {
       "id": "lawhub-16631",
@@ -70,19 +70,86 @@
       "source": "LAW HUB",
       "chars": 994,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11625",
+      "title": "قانون انشاء المجتمعات العمرانية الجديدة – القانون رقم 59 لسنة 1979",
+      "source": "LAW HUB",
+      "chars": 22784,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11568",
+      "title": "قانون نظام الإدارة المحلية – القانون رقم 43 لسنة 1979",
+      "source": "LAW HUB",
+      "chars": 95095,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12546",
+      "title": "قانون التخلص من البرك والمستنقعات ومنع احداث الحفر – القانون رقم 57 لسنة 1978",
+      "source": "LAW HUB",
+      "chars": 12587,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12544",
+      "title": "قانون انشاء صندوق للسجل العيني – القانون رقم 56 لسنة 1978",
+      "source": "LAW HUB",
+      "chars": 2749,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11629",
+      "title": "قانون نظام العاملين المدنيين بالدولة – القانون رقم 47 لسنة 1978",
+      "source": "LAW HUB",
+      "chars": 99512,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11488",
+      "title": "قانون نظام العاملين بالقطاع العام – القانون رقم 48 لسنة 1978",
+      "source": "LAW HUB",
+      "chars": 54841,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12480",
+      "title": "قانون دور الحضانة – القانون رقم 50 لسنة 1977",
+      "source": "LAW HUB",
+      "chars": 9422,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12182",
+      "title": "قانون نظام الأحزاب السياسية – قانون رقم 40 لسنة 1977",
+      "source": "LAW HUB",
+      "chars": 17956,
+      "duplicate_of": null
     }
   ],
-  "failed": [],
+  "failed": [
+    {
+      "id": "lawhub-12482",
+      "title": "قانون تنظيم الموارد العامة للمياه اللازمة للشرب والاستعمال الآدمي – القانون رقم 27 لسنة 1978",
+      "reason": "لم يكتمل استخراج النص أو التحقق من تصنيفه"
+    },
+    {
+      "id": "lawhub-12427",
+      "title": "قانون اقامة وادارة الالات الحرارية والمراجل البخارية – القانون رقم 55 لسنة 1977",
+      "reason": "لم يكتمل استخراج النص أو التحقق من تصنيفه"
+    }
+  ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 317,
+    "LAW HUB": 325,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 317,
+  "catalogSaved": 325,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -116,6 +183,8 @@
     "legislation_batch_010d2.json",
     "legislation_batch_010d3.json",
     "legislation_batch_011a1.json",
-    "legislation_batch_011a2.json"
+    "legislation_batch_011a2.json",
+    "legislation_batch_011b1.json",
+    "legislation_batch_011b2.json"
   ]
 }
