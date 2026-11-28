@@ -1,5 +1,5 @@
 {
-  "total": 697,
+  "total": 704,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2170,6 +2170,55 @@
       "source": "LAW HUB",
       "chars": 6723,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-15811",
+      "title": "قرار رقم 417 لسنة 2025 بشأن تعديل بعض أحكام اللائحة التنفيذية لقانون الضريبة على القيمة المضافة",
+      "source": "LAW HUB",
+      "chars": 4096,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-15800",
+      "title": "قرار رقم 3977 لسنة 2025 بشأن تمد مدة عمل لجان حصر المناطق التى بها أماكن مؤجرة لغرض السكنى لمدة ثلاثة أشهر",
+      "source": "LAW HUB",
+      "chars": 829,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-15789",
+      "title": "قرار رقم 3973 لسنة 2025 بإصدار النظام الأساسي للصندوق الحكومي للتأمين ضد الأخطار الناجمة عن الأخطاء الطبية",
+      "source": "LAW HUB",
+      "chars": 16446,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-15488",
+      "title": "قرار مجلس الوزراء رقم 53 لسنة 2025 بشأن القواعد والشروط والإجراءات اللازمة لتنفيذ المادة (8) من قانون 164 لسنة 2025",
+      "source": "LAW HUB",
+      "chars": 11894,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-15553",
+      "title": "شروط وضوابط وإجراءات تحول الشركات التي تزاول نشاط الاستثمار العقاري أو التطوير العقاري لمزاولة نشاط صناديق الاستثمار العقاري – قرار رقم 179 لسنة 2025",
+      "source": "LAW HUB",
+      "chars": 7727,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-15404",
+      "title": "القرار رقم 274 لسنة 2025 ببدء مدة وقف العمل مؤقتًا بأحكام القانون رقم 113 لسنة 1939 الخاص بضريبة الأطيان",
+      "source": "LAW HUB",
+      "chars": 1934,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-14986",
+      "title": "قرار وزير التعليم العالي والبحث العلمي رقم 1177 لسنة 2025 بشأن نظام وقواعد قبول الطلاب الحاصلين على الشهادة الثانوية العامة وما يعادلها والشهادات الفنية والشهادة الثانوية الأزهرية",
+      "source": "LAW HUB",
+      "chars": 89515,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2186,14 +2235,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 665,
+    "LAW HUB": 672,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 665,
+  "catalogSaved": 672,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2303,11 +2352,12 @@
     "legislation_batch_021a4.json",
     "legislation_batch_021b1.json",
     "legislation_batch_022a1.json",
-    "legislation_batch_022a2.json"
+    "legislation_batch_022a2.json",
+    "legislation_batch_023a1.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 663,
+    "uniquePending": 670,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
