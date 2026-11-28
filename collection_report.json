@@ -1222,11 +1222,35 @@
     "legislation_batch_015a3.json"
   ],
   "gazetteVerification": {
-    "matched": 6,
-    "uniquePending": 521,
+    "matched": 9,
+    "uniquePending": 518,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
-    "reviewDate": "2026-11-28"
+    "reviewDate": "2026-11-28",
+    "bulkInventory": {
+      "date": "2026-11-28",
+      "files_checked": 66,
+      "records_checked": 548,
+      "distinct_ids": 548,
+      "primary": 527,
+      "duplicates": 21,
+      "raw_official_copy_link_domains": {
+        "none": 485,
+        "lawhub.info": 34,
+        "drive.google.com": 4,
+        "eta.gov.eg": 3,
+        "manshurat.org": 1
+      },
+      "matched": 9,
+      "primary_pending": 518,
+      "scope": "فحص حصر البيانات لجميع الملفات؛ لا يعد مطابقة حرفية لما لم تُراجع صفحاته الرسمية",
+      "blockers": [
+        "عدم وجود رابط صورة تشريع في معظم السجلات الخام",
+        "تعذر استرجاع جميع صور المصدر دفعة واحدة بسبب حد الجلسات المتزامنة",
+        "تحتاج النصوص القديمة إلى الحصول على صور الأعداد والملاحق والتحقق من صيغتها وتعديلاتها"
+      ]
+    },
+    "additionalOfficialSourceLocated": 1
   }
 }
