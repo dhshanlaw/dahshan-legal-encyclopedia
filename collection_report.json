@@ -1,354 +1,88 @@
 {
-  "total": 387,
+  "total": 397,
   "added": [
     {
-      "id": "lawhub-16631",
-      "title": "قانون بفرض رسم لمباني وزارة الخارجية بالخارج – قانون رقم 212 لسنة 1980",
+      "id": "lawhub-16481",
+      "title": "قانون السلطة القضائية – قانون رقم 46 لسنة 1972",
       "source": "LAW HUB",
-      "chars": 8304,
+      "chars": 77160,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12552",
-      "title": "قانون انشاء الهيئة القومية لسكك حديد مصر – القانون رقم 152 لسنة 1980",
+      "id": "lawhub-12027",
+      "title": "قانون تنظيم الجامعات – القانون رقم 49 لسنة 1972",
       "source": "LAW HUB",
-      "chars": 14536,
+      "chars": 110948,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12550",
-      "title": "قانون انشاء الهيئة العامة لميناء بورسعيد – القانون رقم 88 لسنة 1980",
+      "id": "lawhub-11679",
+      "title": "قانون نقابة التجاريين – القانون رقم 40 لسنة 1972",
       "source": "LAW HUB",
-      "chars": 1824,
+      "chars": 43232,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11650",
-      "title": "قانون التعاون الزراعي – القانون رقم 122 لسنة 1980",
+      "id": "lawhub-11406",
+      "title": "قانون الفصل بغير الطريق التاديبي – القانون رقم 10 لسنة 1972",
       "source": "LAW HUB",
-      "chars": 50716,
+      "chars": 4609,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11574",
-      "title": "قانون ضريبة الدمغة – القانون رقم 111 لسنة 1980",
+      "id": "lawhub-11397",
+      "title": "قانون مجلس الدولة – القانون رقم 47 لسنة 1972",
       "source": "LAW HUB",
-      "chars": 122684,
+      "chars": 65849,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11497",
-      "title": "قانون بشأن رسوم التفتيش البحري – القانون رقم 156 لسنة 1980",
+      "id": "lawhub-12409",
+      "title": "قانون انشاء هيئة عامة باسم بنك ناصر الاجتماعي – القانون رقم 66 لسنة 1971",
       "source": "LAW HUB",
-      "chars": 768,
+      "chars": 8011,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-11495",
-      "title": "قانون بشان الغاز الطبيعي – القانون رقم 217 لسنة 1980",
+      "id": "lawhub-11998",
+      "title": "قانون هيئة الشرطة – القانون رقم 109 لسنة 1971",
       "source": "LAW HUB",
-      "chars": 4839,
+      "chars": 132395,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12548",
-      "title": "قانون انشاء صندوق للخدمات الطبية برئاسة الجمهورية – القانون رقم 20 لسنة 1979",
+      "id": "lawhub-12326",
+      "title": "قانون الحراس الخصوصيين – القانون رقم 68 لسنة 1970",
       "source": "LAW HUB",
-      "chars": 2657,
+      "chars": 4018,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12211",
-      "title": "قانون المحكمة الدستورية العليا – القانون رقم 48 لسنة 1979",
+      "id": "lawhub-11588",
+      "title": "قانون وضع بعض المشتبه فيهم تحت مراقبة الشرطة – القانون رقم 74 لسنة 1970",
       "source": "LAW HUB",
-      "chars": 27901,
+      "chars": 1573,
       "duplicate_of": null
     },
     {
-      "id": "lawhub-12093",
-      "title": "قانون الترخيص بانشاء دور عرض سينمائي في المباني الجديدة – قانون رقم 67 لسنة 1979",
+      "id": "lawhub-12324",
+      "title": "قانون نادي القضاة – القانون رقم 84 لسنة 1969",
       "source": "LAW HUB",
-      "chars": 994,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11625",
-      "title": "قانون انشاء المجتمعات العمرانية الجديدة – القانون رقم 59 لسنة 1979",
-      "source": "LAW HUB",
-      "chars": 22784,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11568",
-      "title": "قانون نظام الإدارة المحلية – القانون رقم 43 لسنة 1979",
-      "source": "LAW HUB",
-      "chars": 95095,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12546",
-      "title": "قانون التخلص من البرك والمستنقعات ومنع احداث الحفر – القانون رقم 57 لسنة 1978",
-      "source": "LAW HUB",
-      "chars": 12587,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12544",
-      "title": "قانون انشاء صندوق للسجل العيني – القانون رقم 56 لسنة 1978",
-      "source": "LAW HUB",
-      "chars": 2749,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11629",
-      "title": "قانون نظام العاملين المدنيين بالدولة – القانون رقم 47 لسنة 1978",
-      "source": "LAW HUB",
-      "chars": 99512,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11488",
-      "title": "قانون نظام العاملين بالقطاع العام – القانون رقم 48 لسنة 1978",
-      "source": "LAW HUB",
-      "chars": 54841,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12480",
-      "title": "قانون دور الحضانة – القانون رقم 50 لسنة 1977",
-      "source": "LAW HUB",
-      "chars": 9422,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12182",
-      "title": "قانون نظام الأحزاب السياسية – قانون رقم 40 لسنة 1977",
-      "source": "LAW HUB",
-      "chars": 17956,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12482",
-      "title": "قانون تنظيم الموارد العامة للمياه اللازمة للشرب والاستعمال الآدمي – القانون رقم 27 لسنة 1978",
-      "source": "LAW HUB",
-      "chars": 4815,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12427",
-      "title": "قانون اقامة وادارة الالات الحرارية والمراجل البخارية – القانون رقم 55 لسنة 1977",
-      "source": "LAW HUB",
-      "chars": 5824,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11696",
-      "title": "قانون السجل الصناعي – القانون رقم 24 لسنة 1977",
-      "source": "LAW HUB",
-      "chars": 4947,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11664",
-      "title": "قانون تنظيم الشركات السياحية – القانون رقم 38 لسنة 1977",
-      "source": "LAW HUB",
-      "chars": 14428,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11472",
-      "title": "قانون تاجير وبيع الاماكن وتنظيم العلاقة بين الموجر والمستاجر – القانون رقم 49 لسنة 1977",
-      "source": "LAW HUB",
-      "chars": 79043,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12478",
-      "title": "قانون حظر شرب الخمر – القانون رقم 63 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 2089,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12474",
-      "title": "قانون انشاء هيئة المحطات النووية لتوليد الكهرباء – القانون رقم 13 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 24081,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12036",
-      "title": "قانون نظام الطرق الصوفية – القانون رقم 118 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 27414,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11741",
-      "title": "قانون السجل التجاري – القانون رقم 34 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 12553,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11710",
-      "title": "قانون الرقابة على المعادن الثمينة والأحجار ذات القيمة – القانون رقم 68 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 17959,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11586",
-      "title": "قانون التامين الاجتماعي على اصحاب الاعمال ومن في حكمهم – القانون رقم 108 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 25678,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11490",
-      "title": "قانون بشأن الهيئة المصرية العامة للبترول – القانون رقم 20 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 8020,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12710",
-      "title": "قانون تحسين وصيانة الاراضي الزراعية – قانون رقم 38 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 5348,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12704",
-      "title": "قانون انشاء نقابة الفنانين التشكيليين – قانون رقم 83 لسنة 1976",
-      "source": "LAW HUB",
-      "chars": 35825,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12472",
-      "title": "قانون المحافظة على الوثائق الرسمية للدولة وتنظيم اسلوب نشرها – القانون رقم 121 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 2444,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12470",
-      "title": "قانون انشاء صندوق للخدمات الصحية والاجتماعية لاعضاء الهيئات القضائية – القانون رقم 36 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 1755,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12034",
-      "title": "قانون التعاون الاستهلاكي – القانون رقم 109 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 50246,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11718",
-      "title": "قانون الاستيراد والتصدير – القانون رقم 118 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 6863,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11613",
-      "title": "قانون التعاون الإنتاجي – القانون رقم 110 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 56135,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11599",
-      "title": "قانون التامين الاجتماعي – القانون رقم 79 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 162956,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11486",
-      "title": "قانون بشأن نظام هيئة قناة السويس – القانون رقم 30 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 6190,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11474",
-      "title": "قانون الجنسية المصرية – القانون رقم 26 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 20007,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11402",
-      "title": "قانون الكسب غير المشروع – القانون رقم 62 لسنة 1975",
-      "source": "LAW HUB",
-      "chars": 18471,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12468",
-      "title": "قانون انشاء وحدات المقاومة الشعبية – القانون رقم 21 لسنة 1974",
-      "source": "LAW HUB",
-      "chars": 886,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11985",
-      "title": "قانون اتحاد نقابة المهندسين والنقابات الفنية – القانون رقم 68 لسنة 1974",
-      "source": "LAW HUB",
-      "chars": 3207,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-12328",
-      "title": "قانون تنظيم صناعة اجهزة اطفاء الحريق وتعبئتها – القانون رقم 58 لسنة 1973",
-      "source": "LAW HUB",
-      "chars": 4952,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11666",
-      "title": "قانون الخدمة العامة للشباب – القانون رقم 76 لسنة 1973",
-      "source": "LAW HUB",
-      "chars": 5579,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11658",
-      "title": "قانون انشاء نقابة المهن الاجتماعية – القانون رقم 45 لسنة 1973",
-      "source": "LAW HUB",
-      "chars": 31291,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11601",
-      "title": "قانون الادارات القانونية بالمؤسسات العامة والهيئات العامة والوحدات التابعة لها – القانون رقم 47 لسنة 1973",
-      "source": "LAW HUB",
-      "chars": 16960,
-      "duplicate_of": null
-    },
-    {
-      "id": "lawhub-11328",
-      "title": "قانون المرور – القانون رقم 66 لسنة 1973",
-      "source": "LAW HUB",
-      "chars": 91641,
+      "chars": 1014,
       "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 355,
+    "LAW HUB": 365,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 355,
+  "catalogSaved": 365,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -391,6 +125,10 @@
     "legislation_batch_011d2.json",
     "legislation_batch_011d3.json",
     "legislation_batch_011e1.json",
-    "legislation_batch_011e2.json"
+    "legislation_batch_011e2.json",
+    "legislation_batch_012a1.json",
+    "legislation_batch_012a2.json",
+    "legislation_batch_012a3.json",
+    "legislation_batch_012a4.json"
   ]
 }
