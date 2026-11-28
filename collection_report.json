@@ -1,5 +1,5 @@
 {
-  "total": 284,
+  "total": 292,
   "added": [
     {
       "id": "lawhub-11360",
@@ -56,19 +56,75 @@
       "source": "LAW HUB",
       "chars": 5987,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12130",
+      "title": "قانون الاتحاد المصري لمقاولي التشييد والبناء – القانون رقم 104 لسنة 1992",
+      "source": "LAW HUB",
+      "chars": 18539,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11552",
+      "title": "قانون سوق المال – القانون رقم 95 لسنة 1992",
+      "source": "LAW HUB",
+      "chars": 101099,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12018",
+      "title": "قانون الوظائف المدنية القيادية في الجهاز الاداري للدولة والقطاع العام – القانون رقم 5 لسنة 1991",
+      "source": "LAW HUB",
+      "chars": 3291,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11987",
+      "title": "قانون محو الامية وتعليم الكبار – القانون رقم 8 لسنة 1991",
+      "source": "LAW HUB",
+      "chars": 15714,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11712",
+      "title": "قانون بشان بعض الاحكام المتعلقة باملاك الدولة الخاصة – القانون رقم 7 لسنة 1991",
+      "source": "LAW HUB",
+      "chars": 6623,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11654",
+      "title": "قانون بشأن الوظائف المدنية القيادية في الجهاز الإداري للدولة والقطاع العام – القانون رقم 5 لسنة 1991",
+      "source": "LAW HUB",
+      "chars": 3294,
+      "duplicate_of": "lawhub-12018"
+    },
+    {
+      "id": "lawhub-11642",
+      "title": "قانون شركات قطاع الأعمال العام – القانون رقم 203 لسنة 1991",
+      "source": "LAW HUB",
+      "chars": 50627,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12401",
+      "title": "قانون الجمعيات التعاونية التعليمية – القانون رقم 1 لسنة 1990",
+      "source": "LAW HUB",
+      "chars": 4514,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 252,
+    "LAW HUB": 260,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
-  "duplicates": 18,
+  "duplicates": 19,
   "catalogTotal": 745,
-  "catalogSaved": 252,
+  "catalogSaved": 260,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -88,6 +144,8 @@
     "legislation_batch_008b.json",
     "legislation_batch_008c.json",
     "legislation_batch_009a.json",
-    "legislation_batch_009b.json"
+    "legislation_batch_009b.json",
+    "legislation_batch_009d.json",
+    "legislation_batch_009e.json"
   ]
 }
