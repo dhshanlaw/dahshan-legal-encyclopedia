@@ -1,5 +1,5 @@
 {
-  "total": 599,
+  "total": 613,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1484,6 +1484,104 @@
       "source": "LAW HUB",
       "chars": 31240,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12572",
+      "title": "اللائحة التنفيذية لقانون مكافحة الهجرة غير الشرعية وتهريب المهاجرين – قرار رقم 983 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 15863,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12591",
+      "title": "الاحكام المنفذة لقانون بشان بعض قواعد واجراءات التصرف في املاك الدولة الخاصة – قرار رقم 18 لسنة 2017",
+      "source": "LAW HUB",
+      "chars": 17259,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12583",
+      "title": "اللائحة التنفيذية لقانون الاستثمار – قرار رقم 2310 لسنة 2017",
+      "source": "LAW HUB",
+      "chars": 126467,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12579",
+      "title": "اللائحة التنفيذية لقانون تيسير اجراءات منح تراخيص المنشات الصناعية – قرار رقم 1082 لسنة 2017",
+      "source": "LAW HUB",
+      "chars": 25306,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12566",
+      "title": "اللائحة التنفيذية لقانون الخدمة المدنية – القرار رقم 1216 لسنة 2017",
+      "source": "LAW HUB",
+      "chars": 74096,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12558",
+      "title": "اللائحة التنفيذية لقانون الضريبة على القيمة المضافة – القرار رقم 66 لسنة 2017",
+      "source": "LAW HUB",
+      "chars": 140723,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12199",
+      "title": "اللائحة التنفيذية لقانون تنظيم تصوير بطاقات رجال القوات المسلحة ورجال الشرطة وتصنيع وتداول الزى الرسمى المخصص لهم – القرار رقم 899 لسنة 2017",
+      "source": "LAW HUB",
+      "chars": 10213,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12810",
+      "title": "اللائحة التنفيذية لقانون معهد التخطيط القومي – قرار مجلس الوزراء رقم 3248 لسنة 2016",
+      "source": "LAW HUB",
+      "chars": 34385,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12806",
+      "title": "اللائحة التنفيذية لقانون شركات حراسة المنشأت ونقل الاموال – قرار رقم 133 لسنة 2016",
+      "source": "LAW HUB",
+      "chars": 14093,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12381",
+      "title": "اللائحة التنفيذية لقانون الكهرباء – القرار رقم 230 لسنة 2016",
+      "source": "LAW HUB",
+      "chars": 56707,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12221",
+      "title": "اللائحة التنفيذية لقانون تنظيم الضمانات المنقولة – القرار رقم 108 لسنة 2016",
+      "source": "LAW HUB",
+      "chars": 41348,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12195",
+      "title": "اللائحة الداخلية لمجلس النواب – القانون رقم 1 لسنة 2016",
+      "source": "LAW HUB",
+      "chars": 183432,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12651",
+      "title": "اللائحة التنفيذية لقانون تفضيل المنتجات المصرية فى العقود الحكومية – القرار رقم 656 لسنة 2015",
+      "source": "LAW HUB",
+      "chars": 11911,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12822",
+      "title": "القواعد التنفيذية لقانون الحد الاقصي للدخول العاملين باجر لدي اجهزة الدولة – قرار رقم 1265 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 4326,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1500,14 +1598,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 567,
+    "LAW HUB": 581,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 567,
+  "catalogSaved": 581,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1588,11 +1686,16 @@
     "legislation_batch_017b2.json",
     "legislation_batch_017b3.json",
     "legislation_batch_018a1.json",
-    "legislation_batch_018a2.json"
+    "legislation_batch_018a2.json",
+    "legislation_batch_018b1.json",
+    "legislation_batch_018b2.json",
+    "legislation_batch_018b3.json",
+    "legislation_batch_018b4.json",
+    "legislation_batch_018b5.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 566,
+    "uniquePending": 580,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
