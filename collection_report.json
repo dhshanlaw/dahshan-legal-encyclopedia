@@ -1220,5 +1220,13 @@
     "legislation_batch_015a1.json",
     "legislation_batch_015a2.json",
     "legislation_batch_015a3.json"
-  ]
+  ],
+  "gazetteVerification": {
+    "matched": 5,
+    "uniquePending": 522,
+    "duplicates": 21,
+    "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
+    "registry": "gazette_verification.json",
+    "reviewDate": "2026-11-28"
+  }
 }
