@@ -1,5 +1,5 @@
 {
-  "total": 292,
+  "total": 301,
   "added": [
     {
       "id": "lawhub-11360",
@@ -112,19 +112,82 @@
       "source": "LAW HUB",
       "chars": 4514,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12207",
+      "title": "قانون نزع ملكية العقارات للمنفعة العامة – القانون رقم 10 لسنة 1990",
+      "source": "LAW HUB",
+      "chars": 21378,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11591",
+      "title": "قانون التجارة البحرية – القانون رقم 8 لسنة 1990",
+      "source": "LAW HUB",
+      "chars": 122919,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12114",
+      "title": "قانون انشاء صندوق دعم وتمويل المشروعات التعليمية – القانون رقم 227 لسنة 1989",
+      "source": "LAW HUB",
+      "chars": 11668,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11516",
+      "title": "قانون سلامة السفن – القانون رقم 232 لسنة 1989",
+      "source": "LAW HUB",
+      "chars": 15156,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11644",
+      "title": "قانون في شان الشركات العاملة في مجال تلقي الأموال لاستثمارها – قانون رقم 146 لسنة 1988",
+      "source": "LAW HUB",
+      "chars": 19931,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11619",
+      "title": "قانون الجهاز المركزي للمحاسبات – القانون رقم 144 لسنة 1988",
+      "source": "LAW HUB",
+      "chars": 23416,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11514",
+      "title": "قانون خطوط انابيب البترول – القانون رقم 4 لسنة 1988",
+      "source": "LAW HUB",
+      "chars": 3673,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12647",
+      "title": "قانون تحديد المعاملة المالية لرئيس مجلس النواب ورئيس مجلس الوزراء و أعضاء الحكومة والمحافظين ونوابهم – قانون رقم 100 لسنة 1987",
+      "source": "LAW HUB",
+      "chars": 3773,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12407",
+      "title": "قانون انشاء هيئة تنمية واستخدام الطاقة الجديدة والمتجددة – القانون رقم 102 لسنة 1986",
+      "source": "LAW HUB",
+      "chars": 10742,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 260,
+    "LAW HUB": 269,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 19,
   "catalogTotal": 745,
-  "catalogSaved": 260,
+  "catalogSaved": 269,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -146,6 +209,8 @@
     "legislation_batch_009a.json",
     "legislation_batch_009b.json",
     "legislation_batch_009d.json",
-    "legislation_batch_009e.json"
+    "legislation_batch_009e.json",
+    "legislation_batch_009g.json",
+    "legislation_batch_009h.json"
   ]
 }
