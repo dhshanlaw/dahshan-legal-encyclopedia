@@ -1,5 +1,5 @@
 {
-  "total": 685,
+  "total": 691,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2086,6 +2086,48 @@
       "source": "LAW HUB",
       "chars": 11335,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12923",
+      "title": "اللائحة التنفيذية لقانون تنظيم منح التزام المرافق العامة لانشاء وادارة وتشغيل وتطوير المنشآت الصحية – قرار مجلس الوزراء رقم 2856 لسنة 2024",
+      "source": "LAW HUB",
+      "chars": 7106,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12911",
+      "title": "اللائحة التنفيذية لقانون التحالف الوطني للعمل الأهلي التنموي – قرار رقم 741 لسنة 2024",
+      "source": "LAW HUB",
+      "chars": 4777,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12905",
+      "title": "اللائحة التنفيذية لقانون إنشاء الغرف السياحية وتنظيم اتحاد لها – قرار رقم 27 لسنة 2024",
+      "source": "LAW HUB",
+      "chars": 31628,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12886",
+      "title": "القواعد المنفذة لأحكام قانون منح بعض التيسيرات للمصريين المقيمين فى الخارج – قرار رقم 87 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 21156,
+      "duplicate_of": "lawhub-11365"
+    },
+    {
+      "id": "lawhub-12112",
+      "title": "قرار لائحة المأذونين – قرار وزير العدل لسنة 1955",
+      "source": "LAW HUB",
+      "chars": 31223,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12126",
+      "title": "لائحة تنظيم مزاولة مهنة التمريض – قرار وزير الصحة لسنة 1952",
+      "source": "LAW HUB",
+      "chars": 11297,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2102,14 +2144,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 653,
+    "LAW HUB": 659,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
-  "duplicates": 21,
+  "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 653,
+  "catalogSaved": 659,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2216,12 +2258,13 @@
     "legislation_batch_021a1.json",
     "legislation_batch_021a2.json",
     "legislation_batch_021a3.json",
-    "legislation_batch_021a4.json"
+    "legislation_batch_021a4.json",
+    "legislation_batch_021b1.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 652,
-    "duplicates": 21,
+    "uniquePending": 657,
+    "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
     "reviewDate": "2026-11-28",
