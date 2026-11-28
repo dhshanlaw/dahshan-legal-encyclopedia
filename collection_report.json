@@ -1,5 +1,5 @@
 {
-  "total": 367,
+  "total": 377,
   "added": [
     {
       "id": "lawhub-16631",
@@ -196,19 +196,89 @@
       "source": "LAW HUB",
       "chars": 17959,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11586",
+      "title": "قانون التامين الاجتماعي على اصحاب الاعمال ومن في حكمهم – القانون رقم 108 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 25678,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11490",
+      "title": "قانون بشأن الهيئة المصرية العامة للبترول – القانون رقم 20 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 8020,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12710",
+      "title": "قانون تحسين وصيانة الاراضي الزراعية – قانون رقم 38 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 5348,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12704",
+      "title": "قانون انشاء نقابة الفنانين التشكيليين – قانون رقم 83 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 35825,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12472",
+      "title": "قانون المحافظة على الوثائق الرسمية للدولة وتنظيم اسلوب نشرها – القانون رقم 121 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 2444,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12470",
+      "title": "قانون انشاء صندوق للخدمات الصحية والاجتماعية لاعضاء الهيئات القضائية – القانون رقم 36 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 1755,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12034",
+      "title": "قانون التعاون الاستهلاكي – القانون رقم 109 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 50246,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11718",
+      "title": "قانون الاستيراد والتصدير – القانون رقم 118 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 6863,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11613",
+      "title": "قانون التعاون الإنتاجي – القانون رقم 110 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 56135,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11599",
+      "title": "قانون التامين الاجتماعي – القانون رقم 79 لسنة 1975",
+      "source": "LAW HUB",
+      "chars": 162956,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 335,
+    "LAW HUB": 345,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 335,
+  "catalogSaved": 345,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -246,6 +316,9 @@
     "legislation_batch_011b1.json",
     "legislation_batch_011b2.json",
     "legislation_batch_011c1.json",
-    "legislation_batch_011c2.json"
+    "legislation_batch_011c2.json",
+    "legislation_batch_011d1.json",
+    "legislation_batch_011d2.json",
+    "legislation_batch_011d3.json"
   ]
 }
