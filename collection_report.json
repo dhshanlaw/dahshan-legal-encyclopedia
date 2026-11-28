@@ -1,5 +1,5 @@
 {
-  "total": 572,
+  "total": 584,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1295,6 +1295,90 @@
       "source": "LAW HUB",
       "chars": 8610,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12726",
+      "title": "اللائحة التنفيذية لقانون الثروة المعدنية – قرار رقم 108 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 50920,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12702",
+      "title": "اللائحة التنفيذية لقانون انشاء صندوق رعاية المبتكرين والنوابغ – قرار رقم 2587 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 6357,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12687",
+      "title": "اللائحة التنفيذية لقانون تنظيم الصحافة والاعلام والمجلس الاعلى لتنظيم الاعلام – قرار رقم 418 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 14919,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12677",
+      "title": "اللائحة التنفيذية لقانون مكافحة جرائم تقنية المعلومات – قرار رقم 1699 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 14443,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12312",
+      "title": "لائحة بدل السفر ومصروفات الانتقال –  القرار رقم 2403 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 2213,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12716",
+      "title": "اللائحة التنفيذية لقانون تنظيم اتحاد الصناعات المصرية والغرف الصناعية – قرار رقم 2406 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 32387,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12712",
+      "title": "اللائحة التنفيذية لقانون تنظيم استخدام وسائل الدفع غير النقدي – قرار رقم 1776 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 7407,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12694",
+      "title": "اللائحة التنفيذية لقانون تنظيم التعاقدات التي تبرمها الجهات العامة – قرار رقم 692 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 210076,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12689",
+      "title": "اللائحة التنفيذية لقانون حماية المستهلك – قرار رقم 822 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 18688,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12683",
+      "title": "اللائحة التنفيذية لقانون الهيئة الوطنية للاعلام – قرار رقم 1963 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 6128,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12681",
+      "title": "اللائحة التنفيذية لقانون الهيئة الوطنية للصحافة – قرار رقم 1763 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 6037,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12675",
+      "title": "قرار مجلس الوزراء رقم 555 لسنة 2019 بالنظام الاساسى لصندوق مصر ",
+      "source": "LAW HUB",
+      "chars": 36322,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1311,14 +1395,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 540,
+    "LAW HUB": 552,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 540,
+  "catalogSaved": 552,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1394,11 +1478,14 @@
     "legislation_batch_017a2.json",
     "legislation_batch_017a3.json",
     "legislation_batch_017a4.json",
-    "legislation_batch_017a5.json"
+    "legislation_batch_017a5.json",
+    "legislation_batch_017b1.json",
+    "legislation_batch_017b2.json",
+    "legislation_batch_017b3.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 539,
+    "uniquePending": 551,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
