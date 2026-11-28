@@ -1,5 +1,5 @@
 {
-  "total": 646,
+  "total": 661,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1813,6 +1813,111 @@
       "source": "LAW HUB",
       "chars": 354407,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12132",
+      "title": "اللائحة التنفيذية لقانون الاتحاد المصرى لمقاولى التشييد والبناء – القرار  رقم 205 لسنة 1993",
+      "source": "LAW HUB",
+      "chars": 26390,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12020",
+      "title": "اللائحة التنفيذية لقانون الوظائف المدنية القيادية في الجهاز الإداري للدولة والقطاع العام – القرار رقم 1596 لسنة 1991",
+      "source": "LAW HUB",
+      "chars": 11215,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12116",
+      "title": "اللائحة التنفيذية لقانون الطيران المدني – القرار رقم 1 لسنة 1989",
+      "source": "LAW HUB",
+      "chars": 81640,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12004",
+      "title": "اللائحة التنفيذية لقانون تنظيم الجامعات على اكاديمية الفنون – القرار رقم 401 لسنة 1989",
+      "source": "LAW HUB",
+      "chars": 813,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12405",
+      "title": "اللائحة التنفيذية لقانون خطوط انابيب البترول – القرار رقم 292 لسنة 1988",
+      "source": "LAW HUB",
+      "chars": 5365,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12032",
+      "title": "اللائحة التنفيذية لقانون الشركات العاملة في مجال تلقي الأموال لاستثمارها – قرار رقم 344 لسنة 1988",
+      "source": "LAW HUB",
+      "chars": 33202,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12097",
+      "title": "اللائحة التنفيذية لقانون المجتمعات العمرانية الجديدة – القرار رقم 5 لسنة 1985",
+      "source": "LAW HUB",
+      "chars": 2029,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12010",
+      "title": "اللائحة التنفيذية لقانون تعاونيات الثروة المائية – القرار رقم 181 لسنة 1984",
+      "source": "LAW HUB",
+      "chars": 28962,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12008",
+      "title": "اللائحة التنفيذية لقانون المرشدين السياحيين – القرار رقم 29 لسنة 1984",
+      "source": "LAW HUB",
+      "chars": 7332,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17552",
+      "title": "اللائحة التنفيذية لقانون تنظيم أعمال الوكالة التجارية وبعض اعمال الوساطة التجارية – القرار رقم 342 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 13662,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12136",
+      "title": "اللائحة التنفيذية لقانون مزاولة مهنة التوليد – قرار وزير الصحة والسكان رقم 480 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 4328,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12000",
+      "title": "اللائحة التنفيذية لقانون تنظيم المنشات الطبية – القرار رقم 216 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 10785,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11388",
+      "title": "اللائحة التنفيذية لقانون شركات المساهمة وشركات التوصية بالأسهم والشركات ذات المسئولية المحدودة – القرار رقم 96 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 202030,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12038",
+      "title": "اللائحة التنفيذية لقانون نظام الطرق الصوفية – القرار رقم 54 لسنة 1978",
+      "source": "LAW HUB",
+      "chars": 24171,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12144",
+      "title": "اللائحة التنفيذية لقانون قانون التأمين الإجتماعي على أصحاب الأعمال ومن في حكمهم – القرار رقم 282 لسنة 1977",
+      "source": "LAW HUB",
+      "chars": 6444,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1829,14 +1934,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 614,
+    "LAW HUB": 629,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 614,
+  "catalogSaved": 629,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1932,11 +2037,15 @@
     "legislation_batch_019b3.json",
     "legislation_batch_020a1.json",
     "legislation_batch_020a2.json",
-    "legislation_batch_020a3.json"
+    "legislation_batch_020a3.json",
+    "legislation_batch_020b1.json",
+    "legislation_batch_020b2.json",
+    "legislation_batch_020b3.json",
+    "legislation_batch_020b4.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 613,
+    "uniquePending": 628,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
