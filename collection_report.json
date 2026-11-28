@@ -1,5 +1,5 @@
 {
-  "total": 538,
+  "total": 548,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1057,6 +1057,76 @@
       "source": "LAW HUB",
       "chars": 19527,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17017",
+      "title": "قرار رقم 272 لسنة 2025 بشأن تنظيم عمليات التشغيل بالداخل والخارج",
+      "source": "LAW HUB",
+      "chars": 30472,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17021",
+      "title": "قرار رقم 271 لسنة 2025 بشأن تلتزم المنشآت المشار إليها بأن ترسل إلى مديرية العمل المختصة خلال شهري يناير ويوليو من كل عام البيانات الآتية",
+      "source": "LAW HUB",
+      "chars": 1927,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17306",
+      "title": "قرار وزير العمل رقم 270 لسنة 2025",
+      "source": "LAW HUB",
+      "chars": 1600,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17307",
+      "title": "قرار وزير العمل رقم 267 لسنة 2025 بشأن تنظيم أحكام التدرج",
+      "source": "LAW HUB",
+      "chars": 9024,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17073",
+      "title": "قرار رقم 266 لسنة 2025 بشأن قواعد وإجراءات قياس مستوى المهارة وترخيص مزاولة المهن والحرف",
+      "source": "LAW HUB",
+      "chars": 37508,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17018",
+      "title": "قرار رقم 264 لسنة 2025 بشأن تنظيم مزاولة عمليات التدريب وتطوير مستوياته",
+      "source": "LAW HUB",
+      "chars": 23102,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17020",
+      "title": "قرار رقم 260 لسنة 2025 بشأن تحديد الجهة الإدارية المختصة في تطبيق أحكام قانون العمل رقم 14 لسنة 2025",
+      "source": "LAW HUB",
+      "chars": 5975,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17016",
+      "title": "قرار رقم 259 لسنة 2025 بشأن تحديد ضوابط وإجراءات ومواعيد الوفاء بحقوق العمال",
+      "source": "LAW HUB",
+      "chars": 4798,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17308",
+      "title": "قرار الهيئة العامة للرقابة المالية رقم 265 لسنة 2025 بشأن الأحكام المنظمة لأوجه الرقابة على صناديق التأمين الحكومية",
+      "source": "LAW HUB",
+      "chars": 12672,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17301",
+      "title": "قرار الهيئة العامة للرقابة المالية رقم 304 لسنة 2025 بشأن ضوابط مزاولة شركات التأمين بنفسها أو مع غيرها نشاط صناديق الاستثمار",
+      "source": "LAW HUB",
+      "chars": 2365,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1073,14 +1143,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 506,
+    "LAW HUB": 516,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 506,
+  "catalogSaved": 516,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1146,6 +1216,9 @@
     "legislation_batch_014a6.json",
     "legislation_batch_014a7.json",
     "legislation_batch_014a8.json",
-    "legislation_batch_014a9.json"
+    "legislation_batch_014a9.json",
+    "legislation_batch_015a1.json",
+    "legislation_batch_015a2.json",
+    "legislation_batch_015a3.json"
   ]
 }
