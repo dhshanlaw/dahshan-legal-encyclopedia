@@ -1,5 +1,5 @@
 {
-  "total": 613,
+  "total": 626,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1582,6 +1582,97 @@
       "source": "LAW HUB",
       "chars": 4326,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12341",
+      "title": "الضوابط التنظيمية لقانون تنظيم الحق فى الإجتماعات العامة والمواكب والتظاهرات السلمية – القرار رقم 15 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 4304,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12336",
+      "title": "اللائحة التنفيذية لقانون تنظيم شئون اعضاء المهن الطبية – القرار رقم 236 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 12395,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11991",
+      "title": "اللائحة التنفيذية للباب السابع من قانون التعليم – القرار رقم 428 لسنة 2013",
+      "source": "LAW HUB",
+      "chars": 30600,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12826",
+      "title": "اللائحة التنفيذية لقانون التنمية المتكاملة لشبه الجزيرة سيناء – قرار رقم 959 لسنة 2012",
+      "source": "LAW HUB",
+      "chars": 28500,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12411",
+      "title": "اللائحة التنفيذية لقانون انشاء هيئة عامة باسم  بنك ناصر الإجتماعي – القرار رقم 146 لسنة 2011",
+      "source": "LAW HUB",
+      "chars": 13312,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12403",
+      "title": "قواعد تنفيذ احكام قانون سلامة السفن – القرار رقم 287 لسنة 2011",
+      "source": "LAW HUB",
+      "chars": 64533,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12353",
+      "title": "اللائحة التنفيذية لقانون تنظيم زرع الاعضاء البشرية – القرار رقم 93 لسنة 2011",
+      "source": "LAW HUB",
+      "chars": 27918,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12349",
+      "title": "اللائحة التنفيذية لقانون تنظيم الانشطة النووية والاشعاعية – القرار رقم 1326 لسنة 2011",
+      "source": "LAW HUB",
+      "chars": 109393,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12345",
+      "title": "اللائحة التنفيذية لقانون تنظيم مشاركة القطاع الخاص في مشروعات البنية الأساسية والخدمات والمرافق العامة – القرار رقم 238 لسنة 2011",
+      "source": "LAW HUB",
+      "chars": 62971,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12830",
+      "title": "اللائحة التنفيذية لقانون رعاية المريض النفسي – قرار رقم 128 لسنة 2010",
+      "source": "LAW HUB",
+      "chars": 36247,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12722",
+      "title": "اللائحة التنفيذية لقانون الجامعات الخاصة والاهلية – قرار رقم 302 لسنة 2010",
+      "source": "LAW HUB",
+      "chars": 17344,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12124",
+      "title": "اللائحة التنفيذية لقانون الطفل – القرار رقم 2075 لسنة 2010",
+      "source": "LAW HUB",
+      "chars": 119048,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12118",
+      "title": "اللائحة التنفيذية لقانون حماية الاثار – القرار رقم 712 لسنة 2010",
+      "source": "LAW HUB",
+      "chars": 70766,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1598,14 +1689,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 581,
+    "LAW HUB": 594,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 581,
+  "catalogSaved": 594,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1691,11 +1782,15 @@
     "legislation_batch_018b2.json",
     "legislation_batch_018b3.json",
     "legislation_batch_018b4.json",
-    "legislation_batch_018b5.json"
+    "legislation_batch_018b5.json",
+    "legislation_batch_019a1.json",
+    "legislation_batch_019a2.json",
+    "legislation_batch_019a3.json",
+    "legislation_batch_019a4.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 580,
+    "uniquePending": 593,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
