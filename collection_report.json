@@ -1,5 +1,5 @@
 {
-  "total": 397,
+  "total": 406,
   "added": [
     {
       "id": "lawhub-16481",
@@ -70,19 +70,88 @@
       "source": "LAW HUB",
       "chars": 1014,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12322",
+      "title": "قانون تنظيم الاعارة للعمل خارج الجمهورية – القانون رقم 1 لسنة 1969",
+      "source": "LAW HUB",
+      "chars": 606,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12040",
+      "title": "قانون نقابة المهن التعليمية – القانون رقم 79 لسنة 1969",
+      "source": "LAW HUB",
+      "chars": 35674,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12320",
+      "title": "قانون تأسيس شركة انابيب البترول – القانون رقم 74 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 1701,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12318",
+      "title": "قانون منظمات الدفاع الشعبي – القانون رقم 55 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 8956,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11688",
+      "title": "قانون الطرق العامة – القانون رقم 84 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 9889,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11646",
+      "title": "قانون تنظيم الوكالة في اعمال الشهر العقاري والتوثيق – القانون رقم 24 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 6021,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11334",
+      "title": "قانون الاثبات في المواد المدنية والتجارية – القانون رقم 25 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 38486,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11332",
+      "title": "قانون المرافعات المدنية والتجارية – القانون رقم 13 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 182546,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12316",
+      "title": "قانون اعفاء المحررات الخاصة بالمكتبات العامة من رسوم الدمغة – القانون رقم 60 لسنة 1967",
+      "source": "LAW HUB",
+      "chars": 590,
+      "duplicate_of": null
     }
   ],
-  "failed": [],
+  "failed": [
+    {
+      "id": "lawhub-12148",
+      "title": "قانون اعادة تنظيم المركز القومي للبحوث – قرار رقم 980 لسنة 1968",
+      "reason": "لم يكتمل استخراج النص أو التحقق من تصنيفه"
+    }
+  ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 365,
+    "LAW HUB": 374,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 365,
+  "catalogSaved": 374,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -129,6 +198,8 @@
     "legislation_batch_012a1.json",
     "legislation_batch_012a2.json",
     "legislation_batch_012a3.json",
-    "legislation_batch_012a4.json"
+    "legislation_batch_012a4.json",
+    "legislation_batch_012b1.json",
+    "legislation_batch_012b2.json"
   ]
 }
