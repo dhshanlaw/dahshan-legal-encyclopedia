@@ -1,5 +1,5 @@
 {
-  "total": 406,
+  "total": 416,
   "added": [
     {
       "id": "lawhub-16481",
@@ -133,6 +133,76 @@
       "source": "LAW HUB",
       "chars": 590,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12314",
+      "title": "قانون انشاء محكمة الثورة – القانون رقم 48 لسنة 1967",
+      "source": "LAW HUB",
+      "chars": 2174,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12310",
+      "title": "قانون انشاء هيئة عامة لميناء الإسكندرية – القانون رقم 6 لسنة 1967",
+      "source": "LAW HUB",
+      "chars": 1539,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12107",
+      "title": "قانون النظافة العامة – القانون رقم 38 لسنة 1967",
+      "source": "LAW HUB",
+      "chars": 11259,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12308",
+      "title": "قانون تطوير برامج الدراسة بكلية الشريعة والقانون بجامعة الازهر – القانون رقم 50 لسنة 1966",
+      "source": "LAW HUB",
+      "chars": 1499,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12306",
+      "title": "قانون لابنية والاعمال التى تمت بالمخالفة لاحكام قوانين تنظيم المباني وتقسيم الاراضى المعدة للبناء وتنظيم وتوجيه اعمال البناء والهدم – قانون رقم 29 لسنة 1966",
+      "source": "LAW HUB",
+      "chars": 2492,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12304",
+      "title": "قانون تنظيم الاسعاف الطبي العام – القانون رقم 8 لسنة 1966",
+      "source": "LAW HUB",
+      "chars": 3201,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12302",
+      "title": "قانون ترميم وصيانة وتعلية المباني – القانون رقم 1 لسنة 1966",
+      "source": "LAW HUB",
+      "chars": 4563,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11743",
+      "title": "قانون الزراعة – القانون رقم 53 لسنة 1966",
+      "source": "LAW HUB",
+      "chars": 76727,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11714",
+      "title": "قانون مراقبة الاغذية وتنظيم تداولها – القانون رقم 10 لسنة 1966",
+      "source": "LAW HUB",
+      "chars": 7584,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12466",
+      "title": "قانون انشاء اتحاد للناشرين بالجمهورية العربية المتحدة – القانون رقم 25 لسنة 1965",
+      "source": "LAW HUB",
+      "chars": 18081,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -144,14 +214,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 374,
+    "LAW HUB": 384,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 374,
+  "catalogSaved": 384,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -200,6 +270,7 @@
     "legislation_batch_012a3.json",
     "legislation_batch_012a4.json",
     "legislation_batch_012b1.json",
-    "legislation_batch_012b2.json"
+    "legislation_batch_012b2.json",
+    "legislation_batch_012c1.json"
   ]
 }
