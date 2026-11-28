@@ -1,5 +1,5 @@
 {
-  "total": 674,
+  "total": 685,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2009,6 +2009,83 @@
       "source": "LAW HUB",
       "chars": 6616,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11971",
+      "title": "اللائحة التنفيذية لقانون اشغال الطرق العامة – القرار رقم 395 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 17802,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12091",
+      "title": "اللائحة التنفيذية لقانون التوثيق – مرسوم رقم 0 لسنة 1947",
+      "source": "LAW HUB",
+      "chars": 5247,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12044",
+      "title": "اللائحة التنفيذية لقانون تنظيم الشهر العقاري – المرسوم رقم 2 لسنة 1946",
+      "source": "LAW HUB",
+      "chars": 19357,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12101",
+      "title": "اللائحة التنفيذية لقانون ضريبة الاطيان – القرار رقم 51 لسنة 1940",
+      "source": "LAW HUB",
+      "chars": 4411,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12476",
+      "title": "لائحة المخازن لهيئة المحطات النووية لتوليد الكهرباء – القرار رقم 13 لسنة 2024",
+      "source": "LAW HUB",
+      "chars": 40227,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11377",
+      "title": "اللائحة التنفيذية لقانون المالية العامة الموحد – قرار وزير المالية رقم 73 لسنة 2024",
+      "source": "LAW HUB",
+      "chars": 94226,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12901",
+      "title": "اللائحة التنفيذية لقانون حماية وتنمية البحيرات والثروة السمكية – قرار رقم 706 لسنة 2023",
+      "source": "LAW HUB",
+      "chars": 39320,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12897",
+      "title": "اللائحة التنفيذية لقانون الموارد المائية والري – قرار رقم 81 لسنة 2023",
+      "source": "LAW HUB",
+      "chars": 200364,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12866",
+      "title": "اللائحة التنفيذية لقانون انشاء وتنظيم المجلس الصحي المصري – قرار رقم 3798 لسنة 2023",
+      "source": "LAW HUB",
+      "chars": 19956,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12860",
+      "title": "اللائحة التنفيذية لقانون المنشآت الفندقية والسياحية – قرار رقم 705 لسنة 2023",
+      "source": "LAW HUB",
+      "chars": 20955,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12774",
+      "title": "اللائحة الداخلية لتنظيم هيئة اوقاف الكنيسة الكاثوليكية – تشريع رقم 1 لسنة 2023",
+      "source": "LAW HUB",
+      "chars": 11335,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2025,14 +2102,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 642,
+    "LAW HUB": 653,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 642,
+  "catalogSaved": 653,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2135,11 +2212,15 @@
     "legislation_batch_020b4.json",
     "legislation_batch_020c1.json",
     "legislation_batch_020c2.json",
-    "legislation_batch_020c3.json"
+    "legislation_batch_020c3.json",
+    "legislation_batch_021a1.json",
+    "legislation_batch_021a2.json",
+    "legislation_batch_021a3.json",
+    "legislation_batch_021a4.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 641,
+    "uniquePending": 652,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
