@@ -1,5 +1,5 @@
 {
-  "total": 329,
+  "total": 339,
   "added": [
     {
       "id": "lawhub-12433",
@@ -196,19 +196,89 @@
       "source": "LAW HUB",
       "chars": 10198,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12554",
+      "title": "قانون تشغيل العاملين بالمناجم والمحاجر – القانون رقم 27 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 14341,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12456",
+      "title": "قانون انشاء صندوق التمويل الاهلي لرعاية النشء والشباب والرياضة – القانون رقم 5 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 6048,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12002",
+      "title": "قانون تنظيم اكاديمية الفنون – القانون رقم 158 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 54621,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11677",
+      "title": "قانون التعليم – القانون رقم 139 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 74677,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11671",
+      "title": "قانون التعاون الاسكاني – القانون رقم 14 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 50789,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11668",
+      "title": "قانون تنظيم المنشات الطبية – القانون رقم 51 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 13172,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11609",
+      "title": "قانون الطيران المدني – القانون رقم 28 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 119960,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11556",
+      "title": "قانون الاراضي الصحراوية – القانون رقم 143 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 21242,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11380",
+      "title": "قانون شركات المساهمة وشركات التوصية بالاسهم والشركات ذات المسئولية المحددة وشركات الشخص الواحد – القانون رقم 159 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 125353,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12706",
+      "title": "قانون انشاء صندوق تحسين خدمات الرعاية الاجتماعية والصحية لاعضاء هيئة الشرطة واسرهم – قانون رقم 35 لسنة 1981",
+      "source": "LAW HUB",
+      "chars": 4923,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 297,
+    "LAW HUB": 307,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 297,
+  "catalogSaved": 307,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -237,6 +307,9 @@
     "legislation_batch_010a2.json",
     "legislation_batch_010b1.json",
     "legislation_batch_010b2.json",
-    "legislation_batch_010c1.json"
+    "legislation_batch_010c1.json",
+    "legislation_batch_010d1.json",
+    "legislation_batch_010d2.json",
+    "legislation_batch_010d3.json"
   ]
 }
