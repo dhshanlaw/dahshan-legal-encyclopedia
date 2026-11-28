@@ -1,5 +1,5 @@
 {
-  "total": 310,
+  "total": 321,
   "added": [
     {
       "id": "lawhub-12433",
@@ -63,19 +63,96 @@
       "source": "LAW HUB",
       "chars": 17599,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12443",
+      "title": "قانون نظام العاملين بالمجاري والصرف الصحي ومياه الشرب وجمع القمامة والنظافة – القانون رقم 26 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 2830,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12441",
+      "title": "قانون نظام النقود في جمهورية مصر العربية – القانون رقم 94 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 3503,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12439",
+      "title": "قانون المحميات الطبيعية – القانون رقم 102 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 3912,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12383",
+      "title": "قانون انشاء الهيئة القومية للانفاق – القانون رقم 113 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 11451,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12012",
+      "title": "قانون نقابة محفظي وقراء القرآن الكريم – القانون رقم 93 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 31484,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11726",
+      "title": "قانون حماية الاثار – القانون رقم 117 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 48441,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11662",
+      "title": "قانون المرشدين السياحيين ونقابتهم – القانون رقم 121 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 26329,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11660",
+      "title": "قانون تعاونيات الثروة المائية – القانون رقم 123 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 42169,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11640",
+      "title": "قانون في شان هيئات القطاع العام وشركاته – القانون رقم 97 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 37373,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11504",
+      "title": "قانون بشأن نظام النقود في جمهورية مصر العربية – القانون رقم 94 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 3504,
+      "duplicate_of": "lawhub-12441"
+    },
+    {
+      "id": "lawhub-11404",
+      "title": "قانون الهجرة ورعاية المصريين في الخارج – القانون رقم 111 لسنة 1983",
+      "source": "LAW HUB",
+      "chars": 11059,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 278,
+    "LAW HUB": 289,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
-  "duplicates": 19,
+  "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 278,
+  "catalogSaved": 289,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -101,6 +178,8 @@
     "legislation_batch_009g.json",
     "legislation_batch_009h.json",
     "legislation_batch_010a1.json",
-    "legislation_batch_010a2.json"
+    "legislation_batch_010a2.json",
+    "legislation_batch_010b1.json",
+    "legislation_batch_010b2.json"
   ]
 }
