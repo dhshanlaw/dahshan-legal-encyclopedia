@@ -1,5 +1,5 @@
 {
-  "total": 436,
+  "total": 446,
   "added": [
     {
       "id": "lawhub-16481",
@@ -343,6 +343,76 @@
       "source": "LAW HUB",
       "chars": 28423,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11493",
+      "title": "قانون بشان حظر تملك الأجانب للاراضي الزراعية وما في حكمها – القانون رقم 15 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 6393,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12270",
+      "title": "قانون تشكيل المؤتمر الوطني – القانون رقم 35 لسنة 1962",
+      "source": "LAW HUB",
+      "chars": 4525,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12417",
+      "title": "قانون نظيم منشات تصدير القطن في الاقليم المصري – القانون رقم 71 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 4567,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12415",
+      "title": "قانون الكوارث البحرية والحطام البحري – القانون رقم 79 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 10623,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12268",
+      "title": "قانون تنظيم تشغيل العمال في المؤسسات الصناعية – قانون رقم 133 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 2131,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12266",
+      "title": "قانون تنظيم اقراض صندوق الدين العام للمشاريع الانمائية – القانون رقم 87 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 536,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12264",
+      "title": "قانون النقل البحري الساحلي – القانون رقم 63 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 1496,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11686",
+      "title": "قانون اعادة تنظيم الأزهر والهيئات التي يشملها – القانون رقم 103 لسنة 1961",
+      "source": "LAW HUB",
+      "chars": 71429,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12564",
+      "title": "قانون دخول واقامة الاجانب باراضي الجمهورية العربية المتحدة والخروج منها – القانون رقم 89 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 30403,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12419",
+      "title": "قانون التأمين والمعاشات لمستخدمي الدولة وعمالها الدائمين – القانون رقم 37 لسنة 1960",
+      "source": "LAW HUB",
+      "chars": 12305,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -354,14 +424,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 404,
+    "LAW HUB": 414,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 404,
+  "catalogSaved": 414,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -413,6 +483,7 @@
     "legislation_batch_012b2.json",
     "legislation_batch_012c1.json",
     "legislation_batch_012d1.json",
-    "legislation_batch_012e1.json"
+    "legislation_batch_012e1.json",
+    "legislation_batch_012f1.json"
   ]
 }
