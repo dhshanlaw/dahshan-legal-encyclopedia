@@ -1,5 +1,5 @@
 {
-  "total": 357,
+  "total": 367,
   "added": [
     {
       "id": "lawhub-16631",
@@ -126,30 +126,89 @@
       "source": "LAW HUB",
       "chars": 17956,
       "duplicate_of": null
-    }
-  ],
-  "failed": [
+    },
     {
       "id": "lawhub-12482",
       "title": "قانون تنظيم الموارد العامة للمياه اللازمة للشرب والاستعمال الآدمي – القانون رقم 27 لسنة 1978",
-      "reason": "لم يكتمل استخراج النص أو التحقق من تصنيفه"
+      "source": "LAW HUB",
+      "chars": 4815,
+      "duplicate_of": null
     },
     {
       "id": "lawhub-12427",
       "title": "قانون اقامة وادارة الالات الحرارية والمراجل البخارية – القانون رقم 55 لسنة 1977",
-      "reason": "لم يكتمل استخراج النص أو التحقق من تصنيفه"
+      "source": "LAW HUB",
+      "chars": 5824,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11696",
+      "title": "قانون السجل الصناعي – القانون رقم 24 لسنة 1977",
+      "source": "LAW HUB",
+      "chars": 4947,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11664",
+      "title": "قانون تنظيم الشركات السياحية – القانون رقم 38 لسنة 1977",
+      "source": "LAW HUB",
+      "chars": 14428,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11472",
+      "title": "قانون تاجير وبيع الاماكن وتنظيم العلاقة بين الموجر والمستاجر – القانون رقم 49 لسنة 1977",
+      "source": "LAW HUB",
+      "chars": 79043,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12478",
+      "title": "قانون حظر شرب الخمر – القانون رقم 63 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 2089,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12474",
+      "title": "قانون انشاء هيئة المحطات النووية لتوليد الكهرباء – القانون رقم 13 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 24081,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12036",
+      "title": "قانون نظام الطرق الصوفية – القانون رقم 118 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 27414,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11741",
+      "title": "قانون السجل التجاري – القانون رقم 34 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 12553,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11710",
+      "title": "قانون الرقابة على المعادن الثمينة والأحجار ذات القيمة – القانون رقم 68 لسنة 1976",
+      "source": "LAW HUB",
+      "chars": 17959,
+      "duplicate_of": null
     }
   ],
+  "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 325,
+    "LAW HUB": 335,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 325,
+  "catalogSaved": 335,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -185,6 +244,8 @@
     "legislation_batch_011a1.json",
     "legislation_batch_011a2.json",
     "legislation_batch_011b1.json",
-    "legislation_batch_011b2.json"
+    "legislation_batch_011b2.json",
+    "legislation_batch_011c1.json",
+    "legislation_batch_011c2.json"
   ]
 }
