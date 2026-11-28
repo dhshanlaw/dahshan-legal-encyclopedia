@@ -1,5 +1,5 @@
 {
-  "total": 691,
+  "total": 697,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2128,6 +2128,48 @@
       "source": "LAW HUB",
       "chars": 11297,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17337",
+      "title": "اللائحة التنفيذية لقانون الجمارك – القرار رقم 430 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 292273,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-17157",
+      "title": "قانون رقم 140 لسنة 2019 بتعديل بعض أحكام القانون رقم 89 لسنة 1960 والقانون رقم 26 لسنة 1975 بشأن الجنسية المصرية",
+      "source": "LAW HUB",
+      "chars": 3376,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12186",
+      "title": "دستور جمهورية مصر العربية المعدل لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 94580,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12942",
+      "title": "قانون رقم 137 لسنة 2006  – بتعديل بعض أحكام القانون رقم 4 لسنة 1996",
+      "source": "LAW HUB",
+      "chars": 806,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11648",
+      "title": "قانون التامين على عمال المقاولات والمحاجر والملاحات – القرار رقم 74 لسنة 1988",
+      "source": "LAW HUB",
+      "chars": 13694,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12148",
+      "title": "قانون اعادة تنظيم المركز القومي للبحوث – قرار رقم 980 لسنة 1968",
+      "source": "LAW HUB",
+      "chars": 6723,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2144,14 +2186,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 659,
+    "LAW HUB": 665,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 659,
+  "catalogSaved": 665,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2259,11 +2301,13 @@
     "legislation_batch_021a2.json",
     "legislation_batch_021a3.json",
     "legislation_batch_021a4.json",
-    "legislation_batch_021b1.json"
+    "legislation_batch_021b1.json",
+    "legislation_batch_022a1.json",
+    "legislation_batch_022a2.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 657,
+    "uniquePending": 663,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
