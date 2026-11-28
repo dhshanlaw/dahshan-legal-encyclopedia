@@ -1,5 +1,5 @@
 {
-  "total": 584,
+  "total": 599,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1379,6 +1379,111 @@
       "source": "LAW HUB",
       "chars": 36322,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12655",
+      "title": "اللائحة التنفيذية لقانون انشاء هيئة تنمية الصعيد – قرار رقم 757 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 4881,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12637",
+      "title": "القرار رقم 2180 لسنة 2019 بشان القواعد والاجراءات اللازمة لتطبيق احكام قانون تنظيم خدمات النقل البري للركاب باستخدام تكنولوجيا المعلومات",
+      "source": "LAW HUB",
+      "chars": 28582,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12635",
+      "title": "قرار وزير التنمية المحلية رقم 111 لسنة 2019 بشان تنظيم وتشجيع عمل وحدات الطعام المتنقلة",
+      "source": "LAW HUB",
+      "chars": 5633,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12631",
+      "title": "اللائحة التنفيذية لقانون حوافز العلوم والتكنولوجيا والابتكار – قرار رقم 1186 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 24580,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12625",
+      "title": "اللائحة التنفيذية لقانون تنظيم العمل بالمستشفيات الجامعية – قرار رقم 4767 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 17950,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12619",
+      "title": "اللائحة الادارية والمالية لصندوق تكريم شهداء وضحايا ومفقودى ومصابى العمليات الحربية والارهابية والامنية واسرهم – قرار رقم 2916 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 16576,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12611",
+      "title": "اللائحة التنفيذية لقانون انشاء وكالة الفضاء المصرية – قرار رقم 1272 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 18853,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12574",
+      "title": "اللائحة التنفيذية لقانون الهيئة القومية لسلامة الغذاء – قرار رقم 412 لسنة 2019",
+      "source": "LAW HUB",
+      "chars": 19140,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12812",
+      "title": "لائحة شئون العاملين بمعهد التخطيط القومي – قرار رقم 45 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 17198,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12698",
+      "title": "اللائحة التنفيذية لقانون تنظيم بعض احكام الشهر العقارى فى المجتمعات العمرانية الجديدة – قرار رقم 8547 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 11694,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12615",
+      "title": "اللائحة التنفيذية لقانون حقوق الاشخاص ذوي الاعاقة – قرار رقم 2733 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 94391,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12613",
+      "title": "اللائحة التنفيذية لقانون نظام التامين الصحي الشامل – قرار رقم 909 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 45927,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12605",
+      "title": "اللائحة التنفيذية لقانون المنظمات النقابية العمالية وحماية حق التنظيم النقابي – قرار رقم 35 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 20357,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12601",
+      "title": "اللائحة التنفيذية لقانون تنظيم استخدام الطائرات المحركة اليا او لاسلكيا وتداولها والاتجار فيها – قرار رقم 931 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 6926,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12593",
+      "title": "اللائحة التنفيذية لقانون تنظيم انشطة سوق الغاز – القرار رقم 239 لسنة 2018",
+      "source": "LAW HUB",
+      "chars": 31240,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1395,14 +1500,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 552,
+    "LAW HUB": 567,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 552,
+  "catalogSaved": 567,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1481,11 +1586,13 @@
     "legislation_batch_017a5.json",
     "legislation_batch_017b1.json",
     "legislation_batch_017b2.json",
-    "legislation_batch_017b3.json"
+    "legislation_batch_017b3.json",
+    "legislation_batch_018a1.json",
+    "legislation_batch_018a2.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 551,
+    "uniquePending": 566,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
