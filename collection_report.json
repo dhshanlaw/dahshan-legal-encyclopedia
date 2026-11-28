@@ -1,5 +1,5 @@
 {
-  "total": 632,
+  "total": 646,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1715,6 +1715,104 @@
       "source": "LAW HUB",
       "chars": 20242,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12152",
+      "title": "اللائحة التنفيذية لقانون ضريبة الدمغة – قرار رقم 525 لسنة 2006",
+      "source": "LAW HUB",
+      "chars": 26215,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12201",
+      "title": "اللائحه التنفيذيه لقانون التوقيع الالكتروني – القرار رقم 109 لسنة 2005",
+      "source": "LAW HUB",
+      "chars": 19888,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12369",
+      "title": "اللائحه التنفيذيه لقانون حمايه المنافسه ومنع الممارسات الاحتكاريه – القرار رقم 1316 لسنة 2005",
+      "source": "LAW HUB",
+      "chars": 25476,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12451",
+      "title": "اللائحة التنفيذية للهيئة القومية للبريد – القرار رقم 330 لسنة 2004",
+      "source": "LAW HUB",
+      "chars": 33020,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12373",
+      "title": "اللائحه التنفيذيه لقانون انشاء صندوق اعانات الطواريء للعمال – القرار رقم 1395 لسنة 2002",
+      "source": "LAW HUB",
+      "chars": 5925,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12120",
+      "title": "اللائحة التنفيذية لقانون المناطق الاقتصادية ذات الطبيعة الخاصة – قرار رقم 1625 لسنة 2002",
+      "source": "LAW HUB",
+      "chars": 20693,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12016",
+      "title": "اللائحة التنفيذية لقانون الغرف التجارية – القرار رقم 25 لسنة 2002",
+      "source": "LAW HUB",
+      "chars": 30614,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12891",
+      "title": "اللائحة التنفيذية لقانون الايداع والقيد المركزى للاوراق المالية – قرار  رقم 906 لسنة 2001",
+      "source": "LAW HUB",
+      "chars": 41691,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12387",
+      "title": "اللائحة التنفيذية لقانون انشاء الاتحاد العام لمنتجي الدواجن – القرار رقم 97 لسنة 2000",
+      "source": "LAW HUB",
+      "chars": 23417,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11981",
+      "title": "اللائحة التنفيذية لقانون لجان التوفيق فى بعض المنازعات – القرار رقم 1193 لسنة 2000",
+      "source": "LAW HUB",
+      "chars": 1054,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12562",
+      "title": "قرار وزير الداخلية باشتراط الحصول على اذن قبل العمل بالهيئات الأجنبية – القرار رقم 2579 لسنة 1997",
+      "source": "LAW HUB",
+      "chars": 1676,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12454",
+      "title": "اللائحة التنفيذية لقانون الغاز الطبيعي – القرار رقم 820 لسنة 1996",
+      "source": "LAW HUB",
+      "chars": 5170,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12184",
+      "title": "اللائحة التنفيذية لقانون قمع التدليس والغش – قرار رقم 259 لسنة 1996",
+      "source": "LAW HUB",
+      "chars": 8438,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12213",
+      "title": "اللائحة التنفيذية لقانون سوق رأس المال – القرار رقم 135 لسنة 1993",
+      "source": "LAW HUB",
+      "chars": 354407,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1731,14 +1829,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 600,
+    "LAW HUB": 614,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 600,
+  "catalogSaved": 614,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1831,11 +1929,14 @@
     "legislation_batch_019a4.json",
     "legislation_batch_019b1.json",
     "legislation_batch_019b2.json",
-    "legislation_batch_019b3.json"
+    "legislation_batch_019b3.json",
+    "legislation_batch_020a1.json",
+    "legislation_batch_020a2.json",
+    "legislation_batch_020a3.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 599,
+    "uniquePending": 613,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
