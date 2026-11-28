@@ -1,5 +1,5 @@
 {
-  "total": 269,
+  "total": 276,
   "added": [
     {
       "id": "lawhub-11342",
@@ -56,19 +56,68 @@
       "source": "LAW HUB",
       "chars": 7632,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12814",
+      "title": "قانون الحد الاقصى للدخول للعاملين باجر لدى اجهزة الدولة – قانون رقم 63 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 2629,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12724",
+      "title": "قانون الثروة المعدنية – قانون رقم 198 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 47376,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11540",
+      "title": "قانون تنظيم بعض اجراءات الطعن على عقود الدولة – القانون رقم 32 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 1736,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11368",
+      "title": "قانون تنظيم نشاط التمويل متناهي الصغر –  القانون رقم 141 لسنة 2014",
+      "source": "LAW HUB",
+      "chars": 34604,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12233",
+      "title": "قانون تجريم الاعتداء على حرية العمل وتخريب المنشآت – القانون رقم 34 لسنة 2011",
+      "source": "LAW HUB",
+      "chars": 2079,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12361",
+      "title": "قانون الحفاظ على حرمة اماكن العبادة – القانون رقم 113 لسنة 2008",
+      "source": "LAW HUB",
+      "chars": 896,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12367",
+      "title": "قانون تعيين رئيس ديوان رئيس الجمهورية وإعفائه من منصبه – القانون رقم 2 لسنة 2000",
+      "source": "LAW HUB",
+      "chars": 368,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 237,
+    "LAW HUB": 244,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 18,
   "catalogTotal": 745,
-  "catalogSaved": 237,
+  "catalogSaved": 244,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -85,6 +134,7 @@
     "legislation_batch_007a.json",
     "legislation_batch_007b.json",
     "legislation_batch_008a.json",
-    "legislation_batch_008b.json"
+    "legislation_batch_008b.json",
+    "legislation_batch_008c.json"
   ]
 }
