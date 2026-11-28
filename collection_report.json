@@ -1,5 +1,5 @@
 {
-  "total": 717,
+  "total": 721,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2310,6 +2310,34 @@
       "source": "LAW HUB",
       "chars": 79981,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-378",
+      "title": "قانون رقم 10 لسنة 2022 بشأن بعض الإجراءات ومواعيد إخلاء الأماكن المؤجرة للأشخاص الاعتبارية لغير غرض السكنى",
+      "source": "LAW HUB",
+      "chars": 1886,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-16470",
+      "title": "قانون رقم 157 لسنة 2024 بشأن تعديل بعض أحكام قانون المرافعات المدنية والتجارية",
+      "source": "LAW HUB",
+      "chars": 1127,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-89",
+      "title": "قرار رقم 253 لسنة 1974 بإصدار لائحة القومسيونات الطبية",
+      "source": "LAW HUB",
+      "chars": 62078,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12243",
+      "title": "قانون التعريفة الجمركية ورسوم الانتاج – القانون رقم 365 لسنة 1956",
+      "source": "LAW HUB",
+      "chars": 879,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2326,14 +2354,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 685,
+    "LAW HUB": 689,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 685,
+  "catalogSaved": 689,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2446,11 +2474,13 @@
     "legislation_batch_022a2.json",
     "legislation_batch_023a1.json",
     "legislation_batch_023b1.json",
-    "legislation_batch_023c1.json"
+    "legislation_batch_023c1.json",
+    "legislation_batch_024a1.json",
+    "legislation_batch_024a2.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 683,
+    "uniquePending": 687,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
