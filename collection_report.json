@@ -1,5 +1,5 @@
 {
-  "total": 556,
+  "total": 572,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1183,6 +1183,118 @@
       "source": "LAW HUB",
       "chars": 70919,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12876",
+      "title": "اللائحة التنفيذية لقانون انشاء الجامعات التكنولوجية – القرار رقم 1342 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 48582,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12850",
+      "title": "اللائحة التنفيذية لقانون انشاء صندوق الوقف الخيري – قرار رقم 937 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 7532,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12844",
+      "title": "اللائحة التنفيذية لقانون الصكوك السيادية – قرار رقم 1574 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 21416,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12840",
+      "title": "اللائحة التنفيذية لقانون شروط شغل الوظائف او الاستمرار فيها – القرار رقم 1 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 12794,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12798",
+      "title": "اللائحة التنفيذية لقانون تنظيم البحوث الطبية الاكلينيكية – القرار رقم 927 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 27784,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12760",
+      "title": "اللائحة الداخلية لمجلس الشيوخ – قانون رقم 2 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 113141,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12748",
+      "title": "اللائحة التنفيذية لقانون الزراعة العضوية – قرار رقم 169 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 44374,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12734",
+      "title": "اللائحة التنفيذية لقانون التامينات الاجتماعية والمعاشات – القرار رقم 2437 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 242111,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12732",
+      "title": "اللائحة التنفيذية لقانون تنظيم ممارسة العمل الاهلي – القرار رقم 104 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 102588,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12720",
+      "title": "اللائحة لقانون انشاء جهاز تنظيم النقل البري الداخلي والدولي – قرار رقم 90 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 39988,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12643",
+      "title": "اللائحة التنفيذية لقانون الهيئة العامة للتنمية الصناعية – قرار وزير الصناعة والتجارة رقم 198 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 28919,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12641",
+      "title": "لائحة تنظيم التعاقدات التى يبرمها صندوق الاسكان الاجتماعي ودعم التمويل العقاري – قرار رقم 576 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 28117,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12639",
+      "title": "لائحة الشئون المالية لصندوق الاسكان الاجتماعي ودعم التمويل العقاري – قرار رقم 575 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 8429,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12802",
+      "title": "اللائحة التنفيذية لقانون انشاء الهيئة المصرية للشراء الموحد والامداد والتموين الطبي وادارة التكنولوجيا الطبية وهيئة الدواء المصرية – قرار رقم 777 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 36699,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12742",
+      "title": "اللائحة التنفيذية لقانون المحال العامة – قرار رقم 590 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 17801,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12738",
+      "title": "اللائحة التنفيذية لقانون انشاء هيئة تمويل العلوم والتكنولوجيا والابتكار – قرار رقم 423 لسنة 2020",
+      "source": "LAW HUB",
+      "chars": 8610,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1199,14 +1311,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 524,
+    "LAW HUB": 540,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 524,
+  "catalogSaved": 540,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1277,11 +1389,16 @@
     "legislation_batch_015a2.json",
     "legislation_batch_015a3.json",
     "legislation_batch_016a1.json",
-    "legislation_batch_016a2.json"
+    "legislation_batch_016a2.json",
+    "legislation_batch_017a1.json",
+    "legislation_batch_017a2.json",
+    "legislation_batch_017a3.json",
+    "legislation_batch_017a4.json",
+    "legislation_batch_017a5.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 523,
+    "uniquePending": 539,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
