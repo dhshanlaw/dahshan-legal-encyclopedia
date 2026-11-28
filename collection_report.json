@@ -1,5 +1,5 @@
 {
-  "total": 704,
+  "total": 712,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2219,6 +2219,62 @@
       "source": "LAW HUB",
       "chars": 89515,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-13693",
+      "title": "قانون رقم 85 لسنة 2025 بتعديل بعض أحكام قانون مجلس النواب الصادر بالقانون رقم 46 لسنة 2014 والقانون رقم 174 لسنة 2020 في شأن تقسيم دوائر انتخابات مجلس النواب",
+      "source": "LAW HUB",
+      "chars": 23391,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-13686",
+      "title": "قانون رقم 84 لسنة 2025 بتعديل بعض أحكام قانون مجلس الشيوخ",
+      "source": "LAW HUB",
+      "chars": 5144,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-13436",
+      "title": "القرار رقم 186 لسنة 2025 بتعديل بعض احكام لائحة المخازن",
+      "source": "LAW HUB",
+      "chars": 2224,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-13428",
+      "title": "القرار رقم 190 لسنة 2025 بتعديل بعض احكام اللائحة التنفيذية لقانون الضريبة على القيمة المضافة",
+      "source": "LAW HUB",
+      "chars": 3037,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-13285",
+      "title": "قانون بتعديل بعض احكام قانون انشاء الهيئة القومية للأنفاق – قانون رقم 83 لسنة 2025",
+      "source": "LAW HUB",
+      "chars": 2407,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12527",
+      "title": "قرار انشاء المجلس الوطني للسياحة الصحية – القرار رقم 1688 لسنة 2025",
+      "source": "LAW HUB",
+      "chars": 5007,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11907",
+      "title": "القرار رقم 1539 لسنة 2025 بتعديل بعض احكام اللائحة التنفيذية لقانون سوق راس المال",
+      "source": "LAW HUB",
+      "chars": 1895,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-4548",
+      "title": "قرار وزير الاسكان رقم 120 لسنة 2025 بتعديل اللائحة التنفيذية لقانون البناء",
+      "source": "LAW HUB",
+      "chars": 2329,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2235,14 +2291,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 672,
+    "LAW HUB": 680,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 672,
+  "catalogSaved": 680,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2353,11 +2409,12 @@
     "legislation_batch_021b1.json",
     "legislation_batch_022a1.json",
     "legislation_batch_022a2.json",
-    "legislation_batch_023a1.json"
+    "legislation_batch_023a1.json",
+    "legislation_batch_023b1.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 670,
+    "uniquePending": 678,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
