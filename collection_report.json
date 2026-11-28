@@ -1,5 +1,5 @@
 {
-  "total": 426,
+  "total": 436,
   "added": [
     {
       "id": "lawhub-16481",
@@ -273,6 +273,76 @@
       "source": "LAW HUB",
       "chars": 36664,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11694",
+      "title": "قانون نظام السجل العيني – القانون رقم 142 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 21456,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11580",
+      "title": "قانون تنظيم تاجير العقارات المملوكة للدولة ملكية خاصة والتصرف فيها – القانون رقم 100 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 44599,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11512",
+      "title": "قانون انشاء الجهاز المركزي للتنظيم والادارة – القانون رقم 118 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 8182,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11510",
+      "title": "قانون تنظيم مصلحة الشهر العقاري والتوثيق – القانون رقم 5 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 6258,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12284",
+      "title": "قانون ممارسة الحرف واداء الخدمات المتصلة بالملاحة في قناة السويس – القانون رقم 108 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 1716,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12282",
+      "title": "قانون تنظيم نادى القضاة – القانون رقم 76 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 1031,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12276",
+      "title": "قانون الهيئات العامة – القانون رقم 61 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 5542,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12274",
+      "title": "قانون الغاء نظام مشايخ الاقسام والحارات – القانون رقم 16 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 780,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12272",
+      "title": "قانون توزيع أراضى على صغار الزراع – القانون رقم 3 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 1592,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12209",
+      "title": "قانون تنظيم هيئة قضايا الدولة – القانون رقم 75 لسنة 1963",
+      "source": "LAW HUB",
+      "chars": 28423,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -284,14 +354,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 394,
+    "LAW HUB": 404,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 394,
+  "catalogSaved": 404,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -342,6 +412,7 @@
     "legislation_batch_012b1.json",
     "legislation_batch_012b2.json",
     "legislation_batch_012c1.json",
-    "legislation_batch_012d1.json"
+    "legislation_batch_012d1.json",
+    "legislation_batch_012e1.json"
   ]
 }
