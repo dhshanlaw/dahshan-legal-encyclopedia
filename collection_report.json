@@ -1,5 +1,5 @@
 {
-  "total": 721,
+  "total": 722,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2338,6 +2338,13 @@
       "source": "LAW HUB",
       "chars": 879,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-14336",
+      "title": "القانون رقم 90 لسنة 2025 بتعديل قانون مزاولة مهنة الصيدلة",
+      "source": "LAW HUB",
+      "chars": 6985,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2354,14 +2361,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 689,
+    "LAW HUB": 690,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 689,
+  "catalogSaved": 690,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2476,11 +2483,12 @@
     "legislation_batch_023b1.json",
     "legislation_batch_023c1.json",
     "legislation_batch_024a1.json",
-    "legislation_batch_024a2.json"
+    "legislation_batch_024a2.json",
+    "legislation_batch_024b1.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 687,
+    "uniquePending": 688,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
