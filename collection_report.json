@@ -1,5 +1,5 @@
 {
-  "total": 416,
+  "total": 426,
   "added": [
     {
       "id": "lawhub-16481",
@@ -203,6 +203,76 @@
       "source": "LAW HUB",
       "chars": 18081,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12300",
+      "title": "قانون شهادات الاستثمار التي يصدرها البنك الاهلي المصري – القانون رقم 8 لسنة 1965",
+      "source": "LAW HUB",
+      "chars": 1620,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12464",
+      "title": "قانون تنظيم المؤسسات العلاجية – القانون رقم 135 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 4442,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12298",
+      "title": "قانون المؤسسات الصحفية – القانون رقم 151 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 5021,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12296",
+      "title": "قانون انشاء صندوق التأمينات والاعانات لباعة الصحف – القانون رقم 127 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 1428,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12294",
+      "title": "قانون انشاء صندوق التأمينات والاعانات للفنانين والادباء – القانون رقم 126 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 1468,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12292",
+      "title": "قانون نقل ملكية الاتحاد العام لرعاية الأحداث إلى الدولة – القانون رقم 98 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 1825,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12290",
+      "title": "قانون تهريب التبغ – القانون رقم 92 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 3984,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12288",
+      "title": "قانون تحضير الادوية والمستحضرات بالصيدليات تحت اسماء تجارية او بقصد الاتجار فيها – القانون رقم 13 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 2086,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12286",
+      "title": "قانون أسس تصميم وشروط تنفيذ الاعمال الانشائية واعمال البناء –  القانون رقم 6 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 5080,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12138",
+      "title": "قانون اعادة تنظيم الرقابة الادارية – القانون رقم 54 لسنة 1964",
+      "source": "LAW HUB",
+      "chars": 36664,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -214,14 +284,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 384,
+    "LAW HUB": 394,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 384,
+  "catalogSaved": 394,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -271,6 +341,7 @@
     "legislation_batch_012a4.json",
     "legislation_batch_012b1.json",
     "legislation_batch_012b2.json",
-    "legislation_batch_012c1.json"
+    "legislation_batch_012c1.json",
+    "legislation_batch_012d1.json"
   ]
 }
