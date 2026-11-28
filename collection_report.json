@@ -1,5 +1,5 @@
 {
-  "total": 712,
+  "total": 717,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2275,6 +2275,41 @@
       "source": "LAW HUB",
       "chars": 2329,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-477",
+      "title": "قرار رئيس مجلس الوزراء رقم 3601 لسنة 2024",
+      "source": "LAW HUB",
+      "chars": 770,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-257",
+      "title": "قرار رقم 1921 لسنة 2024 بتعديل بعض أحكام اللائحة التنفيذية لقانون التصالح فى بعض مخالفات البناء وتقنين أوضاعها",
+      "source": "LAW HUB",
+      "chars": 1881,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-227",
+      "title": "قرار رقم 1121 لسنة 2024 بإصدار اللائحة التنفيذية لقانون التصالح فى بعض مخالفات البناء وتقنين أوضاعها",
+      "source": "LAW HUB",
+      "chars": 26098,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12095",
+      "title": "قانون تنظيم مراقبة صنع وبيع واستعمال المواد الملونة التي تستعمل في تلوين المواد الغذائية – مرسوم لسنة 1946",
+      "source": "LAW HUB",
+      "chars": 4551,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-170",
+      "title": "قانون رقم 119 لسنة 2008 بشأن إصدار قانون البناء",
+      "source": "LAW HUB",
+      "chars": 79981,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2291,14 +2326,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 680,
+    "LAW HUB": 685,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 22,
   "catalogTotal": 745,
-  "catalogSaved": 680,
+  "catalogSaved": 685,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -2410,11 +2445,12 @@
     "legislation_batch_022a1.json",
     "legislation_batch_022a2.json",
     "legislation_batch_023a1.json",
-    "legislation_batch_023b1.json"
+    "legislation_batch_023b1.json",
+    "legislation_batch_023c1.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 678,
+    "uniquePending": 683,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
