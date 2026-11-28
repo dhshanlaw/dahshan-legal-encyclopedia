@@ -1,5 +1,5 @@
 {
-  "total": 321,
+  "total": 329,
   "added": [
     {
       "id": "lawhub-12433",
@@ -140,19 +140,75 @@
       "source": "LAW HUB",
       "chars": 11059,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12556",
+      "title": "قانون اعادة تنظيم مجمع اللغة العربية – القانون رقم 14 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 11896,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12449",
+      "title": "قانون حماية نهر النيل والمجاري المائية من التلوث – القانون رقم 48 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 13650,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12447",
+      "title": "قانون انهاء الاحكار على الاعيان الموقوفة – القانون رقم 43 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 6240,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11706",
+      "title": "قانون تنظيم اعمال الوكالة التجارية وبعض اعمال الوساطة التجارية او السمسرة العقارية – القانون رقم 120 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 30071,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11692",
+      "title": "قانون سجل المستوردين – القانون رقم 121 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 19313,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11656",
+      "title": "قانون نظام السلك الدبلوماسي والقنصلي – القانون رقم 45 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 44566,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11502",
+      "title": "قانون بشان الموهلات واعداد الربابنة وضباط الملاحة والمهندسين البحريين على السفن – القانون رقم 38 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 11949,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11500",
+      "title": "قانون بشان انشاء الهيئة القومية للبريد – القانون رقم 19 لسنة 1982",
+      "source": "LAW HUB",
+      "chars": 10198,
+      "duplicate_of": null
     }
   ],
   "failed": [],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 289,
+    "LAW HUB": 297,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 20,
   "catalogTotal": 745,
-  "catalogSaved": 289,
+  "catalogSaved": 297,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -180,6 +236,7 @@
     "legislation_batch_010a1.json",
     "legislation_batch_010a2.json",
     "legislation_batch_010b1.json",
-    "legislation_batch_010b2.json"
+    "legislation_batch_010b2.json",
+    "legislation_batch_010c1.json"
   ]
 }
