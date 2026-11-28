@@ -1,0 +1,1014 @@
+{
+  "date": "2026-11-28",
+  "order": "أول 100 تشريع أساسي حسب ترتيب الموقع: السنة تنازليًا ثم رقم التشريع تصاعديًا، مع استبعاد النسخ المكررة",
+  "scope": "فحص روابط وتنزيل نسخ PDF ومقارنة نصية أولية عند الإمكان؛ التشابه يستبعد الأرقام ولا يُعد مطابقة قانونية. الاعتماد بعد المقابلة البصرية الكاملة فقط.",
+  "counts": {
+    "pdf_image_pending_visual_review": 16,
+    "pdf_text_pending_comparison": 46,
+    "previously_verified": 9,
+    "source_pending": 26,
+    "newly_verified": 3
+  },
+  "items": [
+    {
+      "order": 1,
+      "id": "lawhub-20220",
+      "pdf_pages": 8,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-law-3-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 2,
+      "id": "lawhub-17146",
+      "pdf_pages": 1,
+      "normalized_pdf_characters": 740,
+      "preliminary_similarity_without_numbers": 0.5541,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-4-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 3,
+      "id": "lawhub-17119",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1730,
+      "preliminary_similarity_without_numbers": 0.9603,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-36-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 4,
+      "id": "lawhub-18397",
+      "pdf_pages": 38,
+      "normalized_pdf_characters": 34323,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/07/lawhub.info-eg-law-76-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 5,
+      "id": "lawhub-18918",
+      "pdf_pages": 57,
+      "normalized_pdf_characters": 70113,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/07/lawhub.info-eg-law-147-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 6,
+      "id": "lawhub-19387",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.148.of_.2026.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 7,
+      "id": "lawhub-19388",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.149.of_.2026.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 8,
+      "id": "d5e9d8c0e2a9aff4f02ad7c6",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.150.of_.2026.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 9,
+      "id": "lawhub-19699",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/10Nq7P5Ue_lH06MBqZ3iLfgLC23doo5xy/preview",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 10,
+      "id": "lawhub-19390",
+      "pdf_pages": 10,
+      "normalized_pdf_characters": 10201,
+      "preliminary_similarity_without_numbers": 0.9756,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/08/lawhub.info-eg-law-151-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 11,
+      "id": "579d0e099793e44e9ab8a863",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.152.of_.2026.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 12,
+      "id": "8cc26330ae1fc9eea29c5607",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2026-08/law.no_.153.of_.2026.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 13,
+      "id": "d35011d3bd10451ee1350a77",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://portal.eta.gov.eg/sites/default/files/2026-08/law.no_.154.of_.2026.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 14,
+      "id": "lawhub-19430",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1306,
+      "preliminary_similarity_without_numbers": 0.9513,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/08/lawhub.info-eg-law-155-2026.pdf",
+      "status": "newly_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 15,
+      "id": "lawhub-20129",
+      "pdf_pages": 19,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-law-161-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 16,
+      "id": "lawhub-17395",
+      "pdf_pages": 25,
+      "normalized_pdf_characters": 15982,
+      "preliminary_similarity_without_numbers": 0.9615,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-200-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 17,
+      "id": "lawhub-20356",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-259-2026-t1.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 18,
+      "id": "lawhub-19674",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/1_YZ1UimjP5Isnx5_8mtH9qZ3-Huj0ct5/view?usp=sharing",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 19,
+      "id": "lawhub-20050",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 20,
+      "id": "lawhub-20365",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/12rg-N-p9ELNcPcosd_tiuAqt_SEFGG48/preview",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 21,
+      "id": "lawhub-17993",
+      "pdf_pages": 4,
+      "normalized_pdf_characters": 2446,
+      "preliminary_similarity_without_numbers": 0.928,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/03/lawhub.info-eg-dec-896-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 22,
+      "id": "lawhub-20034",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/1ahtcI4fjFdk6p5W6lO3YS3UeKlHn0DFI/view?usp=sharing",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 23,
+      "id": "lawhub-19475",
+      "pdf_pages": 9,
+      "normalized_pdf_characters": 9885,
+      "preliminary_similarity_without_numbers": 0.9642,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/08/lawhub.info-eg-dec-2403-2026.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 24,
+      "id": "lawhub-19691",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/1NVPngc-CORp2C0wvcpxz4TIAVpRcpcZS/preview",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 25,
+      "id": "lawhub-19697",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/1jMbHffuC0msLwjIvK5_xstddOH0GRoCu/preview",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 26,
+      "id": "lawhub-19918",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://drive.google.com/file/d/1GILJiaXcGMFH38e6T-JjehNma0Y6RVwB/preview",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 27,
+      "id": "lawhub-19663",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/10/lawhub.info-eg-dec-3166-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 28,
+      "id": "lawhub-20271",
+      "pdf_pages": 9,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-3356-2026-.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 29,
+      "id": "lawhub-20268",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-3486-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 30,
+      "id": "lawhub-20247",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-3487-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 31,
+      "id": "43a54321b47ced0bb7201737",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-3488-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 32,
+      "id": "092ccbf6e221e73a8dedcc93",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-3489-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 33,
+      "id": "lawhub-20359",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/%D9%82%D8%B1%D8%A7%D8%B1_%D8%B1%D9%82%D9%85_3660_%D9%84%D8%B3%D9%86%D8%A9_2026-t1.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 34,
+      "id": "lawhub-18998",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 30,
+      "preliminary_similarity_without_numbers": 0.0229,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/07/lawhub.info-eg-dec-3715-2026-1.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 35,
+      "id": "lawhub-20366",
+      "pdf_pages": 7,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-3746-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 36,
+      "id": "lawhub-19562",
+      "pdf_pages": 5,
+      "normalized_pdf_characters": 50,
+      "preliminary_similarity_without_numbers": 0.0176,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/09/lawhub.info-eg-dec-5041-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 37,
+      "id": "lawhub-19571",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/10/lawhub.info-eg-dec-5209-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 38,
+      "id": "lawhub-20282",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/11/lawhub.info-eg-dec-5931-2026.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 39,
+      "id": "eta-5-2025",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2025-02/law_no.5.of_.2025.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 40,
+      "id": "eta-6-2025",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2025-02/law_no.6.of_.2025.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 41,
+      "id": "eta-7-2025",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://eta.gov.eg/sites/default/files/2025-02/law_no.7.of_.2025.pdf",
+      "status": "previously_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 42,
+      "id": "lawhub-4581",
+      "pdf_pages": 1,
+      "normalized_pdf_characters": 737,
+      "preliminary_similarity_without_numbers": 0.7935,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/02/%D9%82%D8%A7%D9%86%D9%88%D9%86-9_2025-LAWHUB.info_.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 43,
+      "id": "lawhub-7225",
+      "pdf_pages": 23,
+      "normalized_pdf_characters": 22900,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/04/%D9%82%D8%A7%D9%86%D9%88%D9%86-12-%D9%84%D8%B3%D9%86%D8%A9-2025-_-LAWHUB.info_.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 44,
+      "id": "lawhub-10994",
+      "pdf_pages": 15,
+      "normalized_pdf_characters": 18050,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/04/LAWHUB.info-13_2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 45,
+      "id": "lawhub-11848",
+      "pdf_pages": 110,
+      "normalized_pdf_characters": 120760,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/05/LAWHUB.info-14_2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 46,
+      "id": "lawhub-13592",
+      "pdf_pages": 4,
+      "normalized_pdf_characters": 4420,
+      "preliminary_similarity_without_numbers": 0.9702,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/06/LAWHUB.info_EG_2025_86.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 47,
+      "id": "lawhub-13758",
+      "pdf_pages": 6,
+      "normalized_pdf_characters": 6427,
+      "preliminary_similarity_without_numbers": 0.9526,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/06/LAWHUB.info_EG_law_88-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 48,
+      "id": "lawhub-15512",
+      "pdf_pages": 5,
+      "normalized_pdf_characters": 4127,
+      "preliminary_similarity_without_numbers": 0.9267,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/09/lawhub.info-eg-law-157-2025.pdf.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 49,
+      "id": "lawhub-15367",
+      "pdf_pages": 5,
+      "normalized_pdf_characters": 5299,
+      "preliminary_similarity_without_numbers": 0.9789,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/08/lawhub.info-eg-law-164-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 50,
+      "id": "lawhub-15372",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1118,
+      "preliminary_similarity_without_numbers": 0.9339,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/08/lawhub.info-eg-law-165-2025.pdf",
+      "status": "newly_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 51,
+      "id": "lawhub-15446",
+      "pdf_pages": 8,
+      "normalized_pdf_characters": 8745,
+      "preliminary_similarity_without_numbers": 0.9741,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/08/lawhub.info-eg-law-168-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 52,
+      "id": "lawhub-15517",
+      "pdf_pages": 10,
+      "normalized_pdf_characters": 11960,
+      "preliminary_similarity_without_numbers": 0.9679,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/09/lawhub.info-eg-law-169-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 53,
+      "id": "lawhub-15457",
+      "pdf_pages": 13,
+      "normalized_pdf_characters": 15096,
+      "preliminary_similarity_without_numbers": 0.9828,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/08/lawhub.info-eg-law-170-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 54,
+      "id": "lawhub-15504",
+      "pdf_pages": 22,
+      "normalized_pdf_characters": 24942,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/08/lawhub.info-eg-law-171-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 55,
+      "id": "lawhub-15525",
+      "pdf_pages": 37,
+      "normalized_pdf_characters": 43064,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/09/lawhub.info-eg-law-172-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 56,
+      "id": "lawhub-15532",
+      "pdf_pages": 5,
+      "normalized_pdf_characters": 5019,
+      "preliminary_similarity_without_numbers": 0.9444,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/09/lawhub.info-eg-law-173-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 57,
+      "id": "lawhub-15000",
+      "pdf_pages": 140,
+      "normalized_pdf_characters": 152491,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/11/lawhub.info-eg-law-174-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 58,
+      "id": "lawhub-17016",
+      "pdf_pages": 4,
+      "normalized_pdf_characters": 3838,
+      "preliminary_similarity_without_numbers": 0.9644,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-259-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 59,
+      "id": "lawhub-17020",
+      "pdf_pages": 5,
+      "normalized_pdf_characters": 4593,
+      "preliminary_similarity_without_numbers": 0.9441,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-260-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 60,
+      "id": "lawhub-17018",
+      "pdf_pages": 19,
+      "normalized_pdf_characters": 18759,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-264-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 61,
+      "id": "lawhub-17308",
+      "pdf_pages": 11,
+      "normalized_pdf_characters": 10039,
+      "preliminary_similarity_without_numbers": 0.9876,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-265-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 62,
+      "id": "lawhub-17073",
+      "pdf_pages": 28,
+      "normalized_pdf_characters": 24037,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-266-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 63,
+      "id": "lawhub-17307",
+      "pdf_pages": 8,
+      "normalized_pdf_characters": 7356,
+      "preliminary_similarity_without_numbers": 0.9735,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-267-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 64,
+      "id": "lawhub-17306",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1264,
+      "preliminary_similarity_without_numbers": 0.9389,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-270-2025.pdf",
+      "status": "newly_verified",
+      "publish_ready": true
+    },
+    {
+      "order": 65,
+      "id": "lawhub-17021",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 1411,
+      "preliminary_similarity_without_numbers": 0.9421,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-271-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 66,
+      "id": "lawhub-17017",
+      "pdf_pages": 33,
+      "normalized_pdf_characters": 24800,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-272-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 67,
+      "id": "lawhub-17081",
+      "pdf_pages": 14,
+      "normalized_pdf_characters": 15226,
+      "preliminary_similarity_without_numbers": 0.9719,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-279-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 68,
+      "id": "lawhub-17305",
+      "pdf_pages": 4,
+      "normalized_pdf_characters": 3611,
+      "preliminary_similarity_without_numbers": 0.9698,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-288-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 69,
+      "id": "lawhub-17304",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1365,
+      "preliminary_similarity_without_numbers": 0.9473,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-289-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 70,
+      "id": "lawhub-17303",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1858,
+      "preliminary_similarity_without_numbers": 0.9621,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-290-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 71,
+      "id": "lawhub-17302",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1889,
+      "preliminary_similarity_without_numbers": 0.9628,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-291-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 72,
+      "id": "lawhub-17022",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 2836,
+      "preliminary_similarity_without_numbers": 0.9719,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-292-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 73,
+      "id": "lawhub-17019",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1485,
+      "preliminary_similarity_without_numbers": 0.9345,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-294-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 74,
+      "id": "lawhub-17023",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 2729,
+      "preliminary_similarity_without_numbers": 0.9817,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-299-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 75,
+      "id": "lawhub-17080",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 2587,
+      "preliminary_similarity_without_numbers": 0.9216,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-301-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 76,
+      "id": "lawhub-17097",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 2434,
+      "preliminary_similarity_without_numbers": 0.9601,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-302-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 77,
+      "id": "lawhub-17301",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1795,
+      "preliminary_similarity_without_numbers": 0.8776,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2026/01/lawhub.info-eg-dec-304-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 78,
+      "id": "lawhub-17024",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1017,
+      "preliminary_similarity_without_numbers": 0.8694,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-319-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 79,
+      "id": "lawhub-17025",
+      "pdf_pages": 3,
+      "normalized_pdf_characters": 2016,
+      "preliminary_similarity_without_numbers": 0.9353,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2025/12/lawhub.info-eg-dec-320-2025.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 80,
+      "id": "lawhub-12916",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 81,
+      "id": "lawhub-12918",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 82,
+      "id": "lawhub-12921",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 83,
+      "id": "lawhub-327",
+      "pdf_pages": 95,
+      "normalized_pdf_characters": 115104,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2024/10/%D9%82%D8%A7%D9%86%D9%88%D9%86-155-%D9%84%D8%B3%D9%86%D8%A9-2024-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF-LAWHUB.INFO_.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 84,
+      "id": "manshurat-156-2024",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": "https://manshurat.org/file/89234/download?token=UfVPg_1C",
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 85,
+      "id": "lawhub-480",
+      "pdf_pages": 2,
+      "normalized_pdf_characters": 1231,
+      "preliminary_similarity_without_numbers": 0.9198,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2024/10/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-158-2024-LAWHUB.info_.pdf",
+      "status": "pdf_text_pending_comparison",
+      "publish_ready": false
+    },
+    {
+      "order": 86,
+      "id": "lawhub-12928",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 87,
+      "id": "lawhub-12930",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 88,
+      "id": "lawhub-12903",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 89,
+      "id": "lawhub-12907",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 90,
+      "id": "lawhub-12909",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 91,
+      "id": "lawhub-12913",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 92,
+      "id": "lawhub-208",
+      "pdf_pages": 11,
+      "normalized_pdf_characters": 0,
+      "preliminary_similarity_without_numbers": 0,
+      "candidate_url": "https://lawhub.info/eg/wp-content/uploads/2024/10/%D9%82%D8%A7%D9%86%D9%88%D9%86-187-2023-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%AD-%D9%81%D9%8A-%D8%A8%D8%B9%D8%B6-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-LAWHUB.info_.pdf",
+      "status": "pdf_image_pending_visual_review",
+      "publish_ready": false
+    },
+    {
+      "order": 93,
+      "id": "lawhub-12854",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 94,
+      "id": "lawhub-12856",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 95,
+      "id": "lawhub-11375",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 96,
+      "id": "lawhub-12858",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 97,
+      "id": "lawhub-12864",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 98,
+      "id": "lawhub-12868",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 99,
+      "id": "lawhub-12870",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    },
+    {
+      "order": 100,
+      "id": "lawhub-12878",
+      "pdf_pages": null,
+      "normalized_pdf_characters": null,
+      "preliminary_similarity_without_numbers": null,
+      "candidate_url": null,
+      "status": "source_pending",
+      "publish_ready": false
+    }
+  ]
+}

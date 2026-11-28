@@ -1222,8 +1222,8 @@
     "legislation_batch_015a3.json"
   ],
   "gazetteVerification": {
-    "matched": 9,
-    "uniquePending": 518,
+    "matched": 12,
+    "uniquePending": 515,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
@@ -1251,6 +1251,17 @@
         "تحتاج النصوص القديمة إلى الحصول على صور الأعداد والملاحق والتحقق من صيغتها وتعديلاتها"
       ]
     },
-    "additionalOfficialSourceLocated": 1
+    "additionalOfficialSourceLocated": 1,
+    "first100Audit": {
+      "file": "gazette_audit_first100.json",
+      "counts": {
+        "pdf_image_pending_visual_review": 16,
+        "pdf_text_pending_comparison": 46,
+        "previously_verified": 9,
+        "source_pending": 26,
+        "newly_verified": 3
+      },
+      "date": "2026-11-28"
+    }
   }
 }
