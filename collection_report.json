@@ -1,5 +1,5 @@
 {
-  "total": 549,
+  "total": 556,
   "added": [
     {
       "id": "lawhub-16481",
@@ -1134,6 +1134,55 @@
       "source": "LAW HUB",
       "chars": 16843,
       "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12780",
+      "title": "اللائحة التنفيذية لقانون تنظيم ادارة المخلفات – قرار رقم 722 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 66190,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-11365",
+      "title": "اللائحة التنفيذية لقانون منح بعض التيسيرات للمصريين المقيمين فى الخارج – قرار مجلس الوزراء رقم 87 لسنة 2022",
+      "source": "LAW HUB",
+      "chars": 21162,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12834",
+      "title": "اللائحة التنفيذية لقانون تنظيم عمليات الدم وتجميع البلازما لتصنيع مشتقاتها وتصديرها – قرار رقم 2603 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 21462,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12794",
+      "title": "اللائحة التنفيذية لقانون اعادة تنظيم هيئة الاوقاف المصرية – قرار وزير الاوقاف رقم 251 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 12650,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12788",
+      "title": "اللائحة التنفيذية لقانون الاجراءات الضريبية الموحد – قرار رقم 286 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 47703,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12770",
+      "title": "اللائحة التنفيذية لقانون تنظيم انتظار المركبات فى الشوارع – قرار رقم 5 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 3334,
+      "duplicate_of": null
+    },
+    {
+      "id": "lawhub-12764",
+      "title": "اللائحة التنفيذية لقانون تنمية المشروعات المتوسطة والصغيرة ومتناهية الصغر – قرار رقم 654 لسنة 2021",
+      "source": "LAW HUB",
+      "chars": 70919,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -1150,14 +1199,14 @@
   ],
   "counts": {
     "LAWEG": 19,
-    "LAW HUB": 517,
+    "LAW HUB": 524,
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6
   },
   "duplicates": 21,
   "catalogTotal": 745,
-  "catalogSaved": 517,
+  "catalogSaved": 524,
   "newSources": [],
   "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
   "dataFiles": [
@@ -1227,11 +1276,12 @@
     "legislation_batch_015a1.json",
     "legislation_batch_015a2.json",
     "legislation_batch_015a3.json",
-    "legislation_batch_016a1.json"
+    "legislation_batch_016a1.json",
+    "legislation_batch_016a2.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 516,
+    "uniquePending": 523,
     "duplicates": 21,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
