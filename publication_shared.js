@@ -22,7 +22,45 @@ export async function createPublicationClient() {
     if(!r.ok){if(auth&&r.status===401)session=null;throw Error('HTTP '+r.status);}
     const body=await r.text();return body?JSON.parse(body):null;
   }
+  // Read-only real-time notifications; REST remains the source of truth.
+  // No staff access token is sent to this public-read subscription.
+  function subscribe(onChange,onStatus=()=>{}){
+    let socket=null,heartbeat=null,reconnect=null,joinTimeout=null,stopped=false,ref=0,joined=false,retries=0,pendingHeartbeat=null;
+    const topic='realtime:dahshan-publication-state';
+    const report=status=>{try{onStatus(status)}catch{}};
+    const changed=()=>{try{onChange()}catch{}};
+    function cleanup(){clearInterval(heartbeat);clearTimeout(joinTimeout);heartbeat=null;joinTimeout=null;pendingHeartbeat=null;joined=false}
+    function connect(){
+      if(stopped||typeof WebSocket==='undefined')return;
+      report('connecting');
+      const wsURL=new URL('/realtime/v1/websocket',root);wsURL.protocol='wss:';wsURL.searchParams.set('apikey',key);wsURL.searchParams.set('vsn','1.0.0');
+      try{socket=new WebSocket(wsURL.toString())}catch{schedule();return}
+      const ws=socket;
+      let joinRef=null;
+      function send(t,event,payload,join_ref=null){if(ws.readyState!==1)return null;const id=String(++ref);ws.send(JSON.stringify({topic:t,event,payload,ref:id,join_ref}));return id}
+      ws.onopen=()=>{
+        joinRef=String(ref+1);
+        send(topic,'phx_join',{config:{broadcast:{ack:false,self:false},presence:{enabled:false},postgres_changes:[{event:'*',schema:'public',table:'publication_state'}],private:false}},joinRef);
+        joinTimeout=setTimeout(()=>{if(!joined)ws.close()},12000);
+        heartbeat=setInterval(()=>{if(pendingHeartbeat){ws.close();return}pendingHeartbeat=send('phoenix','heartbeat',{})},20000);
+      };
+      ws.onmessage=e=>{
+        if(ws!==socket||stopped)return;let m;try{m=JSON.parse(e.data)}catch{return}
+        if(m.topic==='phoenix'&&m.event==='phx_reply'&&m.ref===pendingHeartbeat){pendingHeartbeat=null;return}
+        if(m.topic!==topic)return;
+        if(m.event==='phx_reply'&&m.ref===joinRef){if(m.payload?.status!=='ok'){ws.close();return}clearTimeout(joinTimeout);joined=true;retries=0;report('live');changed();return}
+        if(m.event==='postgres_changes'&&m.payload?.data?.schema==='public'&&m.payload?.data?.table==='publication_state')changed();
+        if(m.event==='phx_error'||m.event==='phx_close'||(m.event==='system'&&m.payload?.status==='error'))ws.close();
+      };
+      ws.onerror=()=>{try{ws.close()}catch{}};
+      ws.onclose=()=>{if(ws!==socket)return;cleanup();socket=null;report('offline');schedule()};
+    }
+    function schedule(){if(stopped)return;clearTimeout(reconnect);reconnect=setTimeout(connect,Math.min(30000,1000*2**Math.min(retries++,5)))}
+    connect();
+    return ()=>{stopped=true;clearTimeout(reconnect);cleanup();if(socket)socket.close()};
+  }
   return {
+    subscribe,
     get signedIn(){return !!session?.access_token && Date.now()<session.expiresAt;},
     async login(email,password){
       const s=await req('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email,password})});
