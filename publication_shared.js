@@ -1,0 +1,46 @@
+// Shared publication client. Uses only Supabase public/publishable key.
+export async function createPublicationClient() {
+  const c=await fetch('publication_config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  if(!c?.url||!c?.publishableKey) return null;
+  const base=new URL(c.url);
+  if(base.protocol!=='https:') throw Error('Invalid shared database URL');
+  const root=base.origin, key=c.publishableKey;
+  let session=null;
+  const headers=(auth=false)=>({
+    apikey:key,'Content-Type':'application/json',
+    ...(auth&&session?.access_token?{Authorization:'Bearer '+session.access_token}:{})
+  });
+  async function req(path,opts={}) {
+    const {auth=false,...init}=opts;
+    const r=await fetch(root+path,{...init,cache:'no-store',headers:{...headers(auth),...init.headers}});
+    if(!r.ok){if(auth&&r.status===401)session=null;throw Error('HTTP '+r.status);}
+    const body=await r.text();return body?JSON.parse(body):null;
+  }
+  return {
+    get signedIn(){return !!session?.access_token && Date.now()<session.expiresAt;},
+    async login(email,password){
+      const s=await req('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email,password})});
+      if(!s?.access_token)throw Error('Login failed');
+      session={access_token:s.access_token,expiresAt:Date.now()+1000*(s.expires_in||3600)-5000};
+    },
+    logout(){session=null;},
+    async read(){
+      const ids=[];
+      for(let offset=0;;offset+=500){
+        const rows=await req('/rest/v1/publication_state?select=legislation_id&published=eq.true&order=legislation_id.asc&limit=500&offset='+offset);
+        if(!Array.isArray(rows))throw Error('Invalid state');
+        ids.push(...rows.map(r=>r.legislation_id));
+        if(rows.length<500)break;
+      }
+      return ids;
+    },
+    async set(id,value){
+      if(!this.signedIn)throw Error('Login required');
+      return req('/rest/v1/rpc/set_publication_state',{auth:true,method:'POST',body:JSON.stringify({p_id:id,p_published:value})});
+    },
+    async importLegacy(ids){
+      if(!this.signedIn)throw Error('Login required');
+      return req('/rest/v1/rpc/import_publication_state',{auth:true,method:'POST',body:JSON.stringify({p_ids:ids})});
+    }
+  };
+}
