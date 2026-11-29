@@ -19,7 +19,7 @@ export async function createPublicationClient() {
   async function req(path,opts={}) {
     const {auth=false,...init}=opts;
     const r=await timedFetch(root+path,{...init,cache:'no-store',headers:{...headers(auth),...init.headers}});
-    if(!r.ok){if(auth&&r.status===401)session=null;throw Error('HTTP '+r.status);}
+    if(!r.ok){const err=await r.json().catch(()=>null);if(auth&&r.status===401)session=null;throw Error(err?.message||'HTTP '+r.status);}
     const body=await r.text();return body?JSON.parse(body):null;
   }
   // Read-only real-time notifications; REST remains the source of truth.
@@ -62,10 +62,13 @@ export async function createPublicationClient() {
   return {
     subscribe,
     get signedIn(){return !!session?.access_token && Date.now()<session.expiresAt;},
+    get userId(){return this.signedIn?session.userId:null;},
+    get isAdmin(){return this.signedIn&&session.role==='admin';},
     async login(email,password){
       const s=await req('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email,password})});
       if(!s?.access_token)throw Error('Login failed');
-      session={access_token:s.access_token,expiresAt:Date.now()+1000*(s.expires_in||3600)-5000};
+      session={access_token:s.access_token,expiresAt:Date.now()+1000*(s.expires_in||3600)-5000,userId:s.user?.id};
+      try{if(!session.userId)throw Error('No user');const rows=await req('/rest/v1/profiles?select=id,role,active&id=eq.'+encodeURIComponent(session.userId),{auth:true});const profile=rows?.[0];if(!profile?.active||!['admin','lawyer'].includes(profile.role))throw Error('STAFF_REQUIRED');session.role=profile.role;}catch(e){session=null;throw e;}
     },
     logout(){session=null;},
     async read(){
@@ -78,6 +81,13 @@ export async function createPublicationClient() {
       }
       return ids;
     },
+    async readWork(){
+      if(!this.signedIn)return [];
+      const result=[];
+      for(let offset=0;;offset+=500){const rows=await req('/rest/v1/encyclopedia_work?select=legislation_id,owner_id,owner_name,started_at,expires_at,publisher_id,publisher_name,published_at&order=legislation_id.asc&limit=500&offset='+offset,{auth:true});if(!Array.isArray(rows))throw Error('Invalid work state');result.push(...rows);if(rows.length<500)break;}
+      return result;
+    },
+    async workAction(id,action){if(!this.signedIn)throw Error('Login required');return req('/rest/v1/rpc/encyclopedia_work_action',{auth:true,method:'POST',body:JSON.stringify({p_id:id,p_action:action})});},
     async set(id,value){
       if(!this.signedIn)throw Error('Login required');
       return req('/rest/v1/publication_state?on_conflict=legislation_id',{auth:true,method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({legislation_id:id,published:value})});
