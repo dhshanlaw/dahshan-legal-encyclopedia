@@ -1,5 +1,5 @@
 {
-  "total": 722,
+  "total": 726,
   "added": [
     {
       "id": "lawhub-16481",
@@ -2345,6 +2345,34 @@
       "source": "LAW HUB",
       "chars": 6985,
       "duplicate_of": null
+    },
+    {
+      "id": "mks-34337",
+      "title": "قرار رئيس الجمهورية رقم 116 لسنة 2026 بتكليف رئيس مجلس إدارة الهيئة العامة للرقابة المالية",
+      "source": "الذاكرة القانونية",
+      "chars": 522,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-34307",
+      "title": "قرار رئيس الجمهورية رقم 75 لسنة 2026 بشأن تعديل تشكيل الحكومة",
+      "source": "الذاكرة القانونية",
+      "chars": 2535,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-34891",
+      "title": "قرار رئيس مجلس الوزراء رقم 1966 لسنة 2026 بإصدار لائحة شئون العاملين بالمجلس الصحي المصري",
+      "source": "الذاكرة القانونية",
+      "chars": 61690,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-34892",
+      "title": "قرار رئيس مجلس الوزراء رقم 1985 لسنة 2026 بإصدار اللائحة التنفيذية لقانون التخطيط العام للدولة",
+      "source": "الذاكرة القانونية",
+      "chars": 64626,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -2364,13 +2392,16 @@
     "LAW HUB": 690,
     "المدونة": 6,
     "منشورات قانونية": 1,
-    "مصلحة الضرائب المصرية": 6
+    "مصلحة الضرائب المصرية": 6,
+    "الذاكرة القانونية": 4
   },
   "duplicates": 22,
   "catalogTotal": 745,
   "catalogSaved": 690,
-  "newSources": [],
-  "scope": "دفعة جزئية؛ النصوص قيد المراجعة",
+  "newSources": [
+    "الذاكرة القانونية"
+  ],
+  "scope": "دفعة من خارج فهرس LAW HUB؛ النصوص قيد المراجعة وفحص التكرار النهائي",
   "dataFiles": [
     "legislation.json",
     "legislation_batch_002.json",
@@ -2484,11 +2515,14 @@
     "legislation_batch_023c1.json",
     "legislation_batch_024a1.json",
     "legislation_batch_024a2.json",
-    "legislation_batch_024b1.json"
+    "legislation_batch_024b1.json",
+    "legislation_batch_025a1.json",
+    "legislation_batch_025a2.json",
+    "legislation_batch_025a3.json"
   ],
   "gazetteVerification": {
     "matched": 12,
-    "uniquePending": 688,
+    "uniquePending": 692,
     "duplicates": 22,
     "scope": "مطابقة النص وقت صدوره مع صورة الجريدة الرسمية؛ لا يشمل حصر التعديلات والإلغاءات اللاحقة",
     "registry": "gazette_verification.json",
