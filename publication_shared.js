@@ -1,6 +1,12 @@
 // Shared publication client. Uses only Supabase public/publishable key.
 export async function createPublicationClient() {
-  const c=await fetch('publication_config.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+  async function timedFetch(url,options={},ms=12000){
+    const controller=new AbortController();
+    const timer=setTimeout(()=>controller.abort(),ms);
+    try{return await fetch(url,{...options,signal:controller.signal});}
+    finally{clearTimeout(timer);}
+  }
+  const c=await timedFetch('publication_config.json?v=shared-20261129-3',{cache:'no-store'}).then(r=>r.ok?r.json():null);
   if(!c?.url||!c?.publishableKey) return null;
   const base=new URL(c.url);
   if(base.protocol!=='https:') throw Error('Invalid shared database URL');
@@ -12,7 +18,7 @@ export async function createPublicationClient() {
   });
   async function req(path,opts={}) {
     const {auth=false,...init}=opts;
-    const r=await fetch(root+path,{...init,cache:'no-store',headers:{...headers(auth),...init.headers}});
+    const r=await timedFetch(root+path,{...init,cache:'no-store',headers:{...headers(auth),...init.headers}});
     if(!r.ok){if(auth&&r.status===401)session=null;throw Error('HTTP '+r.status);}
     const body=await r.text();return body?JSON.parse(body):null;
   }
