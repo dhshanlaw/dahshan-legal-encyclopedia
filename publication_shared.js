@@ -36,11 +36,11 @@ export async function createPublicationClient() {
     },
     async set(id,value){
       if(!this.signedIn)throw Error('Login required');
-      return req('/rest/v1/rpc/set_publication_state',{auth:true,method:'POST',body:JSON.stringify({p_id:id,p_published:value})});
+      return req('/rest/v1/publication_state?on_conflict=legislation_id',{auth:true,method:'POST',headers:{Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({legislation_id:id,published:value})});
     },
     async importLegacy(ids){
       if(!this.signedIn)throw Error('Login required');
-      return req('/rest/v1/rpc/import_publication_state',{auth:true,method:'POST',body:JSON.stringify({p_ids:ids})});
+      return req('/rest/v1/publication_state?on_conflict=legislation_id',{auth:true,method:'POST',headers:{Prefer:'resolution=ignore-duplicates,return=minimal'},body:JSON.stringify(ids.map(id=>({legislation_id:id,published:true})))});
     }
   };
 }
