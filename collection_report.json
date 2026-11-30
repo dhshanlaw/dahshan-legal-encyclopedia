@@ -1,5 +1,5 @@
 {
-  "total": 1103,
+  "total": 1116,
   "added": [
     {
       "id": "lawhub-16481",
@@ -5012,6 +5012,97 @@
       "source": "الذاكرة القانونية",
       "chars": 27263,
       "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24365",
+      "title": "قانون رقم 625 لسنة 1954 باللائحة الأساسية لكلية الطب بجامعة الاسكندرية",
+      "source": "الذاكرة القانونية",
+      "chars": 19451,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24369",
+      "title": "قانون رقم 629 لسنة 1954 باللائحة الأساسية لكلية الحقوق بجامعة عين شمس",
+      "source": "الذاكرة القانونية",
+      "chars": 2290,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24526",
+      "title": "قانون رقم 108 لسنة 1987 بتعديل بعض أحكام القانون رقم 91 لسنة 1975 بإنشاء أكاديمية الشرطة المعدل بالقانون رقم 21 لسنة 1985",
+      "source": "الذاكرة القانونية",
+      "chars": 8629,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24529",
+      "title": "قانون رقم 11 لسنة 1989 بتعديل بعض أحكام القانون رقم 103 لسنة 1961 بإعادة تنظيم الأزهر والهيئات التى يشملها",
+      "source": "الذاكرة القانونية",
+      "chars": 5359,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24537",
+      "title": "قانون رقم 12 لسنة 2009 بإصدار قانون الجامعات الخاصة والأهلية وبتعديل نص المادة (189) من قانون تنظيم الجامعات الصادر بالقانون رقم 49 لسنة 1972",
+      "source": "الذاكرة القانونية",
+      "chars": 6935,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24539",
+      "title": "مرسوم بقانون رقم 13 لسنة 2012 بتعديل بعض أحكام القانون رقم 103 لسنة 1961 بشأن إعادة تنظيم الأزهر والهيئات التى يشملها",
+      "source": "الذاكرة القانونية",
+      "chars": 9391,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24540",
+      "title": "قانون رقم 84 لسنة 2012 بتعديل بعض أحكام قانون تنظيم الجامعات الصادر بالقانون رقم 49 لسنة 1972",
+      "source": "الذاكرة القانونية",
+      "chars": 5277,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24541",
+      "title": "قانون رقم 7 لسنة 2013 بتعديل بعض أحكام القانون رقم 156 لسنة 2007 المعدل للقانون رقم 103 لسنة 1961 بشأن إعادة تنظيم الأزهر والهيئات التى يشملها",
+      "source": "الذاكرة القانونية",
+      "chars": 7499,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24617",
+      "title": "قانون رقم 109 لسنة 1993 بالترخيص لوزير البترول والثروة المعدنية في الاتفاق مع الهيئة المصرية العامة للبترول وشركة ايوك كوانك على تعديل الاتفاقية الموقعة بموجب القانون رقم ١٦ لسنة ١٩٧٨ للبحث عن البترول واستغلاله في بعض مناطق خليج السويس ودلتا النيل",
+      "source": "الذاكرة القانونية",
+      "chars": 1169,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24618",
+      "title": "قانون رقم 111 لسنة 1993 بالترخيص لوزير البترول والثروة المعدنية في التعاقد مع الهيئة المصرية العامة للبترول وشركة أموكو للزيت مصر في شان البحث عن البترول واستغلاله في منطقة شرق شقير البحرية بخليج السويس",
+      "source": "الذاكرة القانونية",
+      "chars": 905,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24619",
+      "title": "قانون رقم 112 لسنة 1993 بالترخيص لوزير البترول والثروة المعدنية في الاتفاق مع الهيئة المصرية العامة للبترول وشركة ماراثون للبترول مصر المحدودة على تعديل العقد الصادر بالقانون رقم ١٨ لسنة ١٩٩ ٢",
+      "source": "الذاكرة القانونية",
+      "chars": 1044,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24620",
+      "title": "قانون رقم 116 لسنة 1993 باعتماد خطة التنمية الاقتصادية والاجتماعية لعام ٩٣ / ١٩٩٤ السنة الثانية من الخطة الخمسية (٩٢ /",
+      "source": "الذاكرة القانونية",
+      "chars": 9028,
+      "duplicate_of": null
+    },
+    {
+      "id": "mks-law-24621",
+      "title": "قانون رقم 7 لسنة 1994 بالترخيص لوزير البترول في الاتفاق مع الهيئة المصرية العامة للبترول وشرکتی اموكو للزيت مصر وابوك كوانك على تعديل النصوص الخاصة بتسعير الغاز الواردة في اتفاقيتي الالتزام الموقعين بموجب القانونين رقمي لسنة ١٩٩٢ ، ٩ لسنة",
+      "source": "الذاكرة القانونية",
+      "chars": 1126,
+      "duplicate_of": null
     }
   ],
   "failed": [
@@ -5032,7 +5123,7 @@
     "المدونة": 6,
     "منشورات قانونية": 1,
     "مصلحة الضرائب المصرية": 6,
-    "الذاكرة القانونية": 380,
+    "الذاكرة القانونية": 393,
     "المطابع الأميرية": 1
   },
   "duplicates": 22,
@@ -5043,7 +5134,7 @@
     "المطابع الأميرية"
   ],
   "scope": "استبعاد 60 قانونًا لربط الحسابات الختامية للموازنة من الفهرس النشط؛ حفظ النصوص السابقة خارج الفهرس واستبقاء التشريعات الموضوعية.",
-  "dataFiles": "legislation.json,legislation_batch_002.json,legislation_batch_003a.json,legislation_batch_003b.json,legislation_batch_004a.json,legislation_batch_004b.json,legislation_batch_004c.json,legislation_batch_004d.json,legislation_batch_005a.json,legislation_batch_006a.json,legislation_batch_007a.json,legislation_batch_007b.json,legislation_batch_008a.json,legislation_batch_008b.json,legislation_batch_008c.json,legislation_batch_009a.json,legislation_batch_009b.json,legislation_batch_009d.json,legislation_batch_009e.json,legislation_batch_009g.json,legislation_batch_009h.json,legislation_batch_010a1.json,legislation_batch_010a2.json,legislation_batch_010b1.json,legislation_batch_010b2.json,legislation_batch_010c1.json,legislation_batch_010d1.json,legislation_batch_010d2.json,legislation_batch_010d3.json,legislation_batch_011a1.json,legislation_batch_011a2.json,legislation_batch_011b1.json,legislation_batch_011b2.json,legislation_batch_011c1.json,legislation_batch_011c2.json,legislation_batch_011d1.json,legislation_batch_011d2.json,legislation_batch_011d3.json,legislation_batch_011e1.json,legislation_batch_011e2.json,legislation_batch_012a1.json,legislation_batch_012a2.json,legislation_batch_012a3.json,legislation_batch_012a4.json,legislation_batch_012b1.json,legislation_batch_012b2.json,legislation_batch_012c1.json,legislation_batch_012d1.json,legislation_batch_012e1.json,legislation_batch_012f1.json,legislation_batch_012g1.json,legislation_batch_013a1.json,legislation_batch_013a2.json,legislation_batch_013a3.json,legislation_batch_014a1.json,legislation_batch_014a2.json,legislation_batch_014a3.json,legislation_batch_014a4.json,legislation_batch_014a5.json,legislation_batch_014a6.json,legislation_batch_014a7.json,legislation_batch_014a8.json,legislation_batch_014a9.json,legislation_batch_015a1.json,legislation_batch_015a2.json,legislation_batch_015a3.json,legislation_batch_016a1.json,legislation_batch_016a2.json,legislation_batch_017a1.json,legislation_batch_017a2.json,legislation_batch_017a3.json,legislation_batch_017a4.json,legislation_batch_017a5.json,legislation_batch_017b1.json,legislation_batch_017b2.json,legislation_batch_017b3.json,legislation_batch_018a1.json,legislation_batch_018a2.json,legislation_batch_018b1.json,legislation_batch_018b2.json,legislation_batch_018b3.json,legislation_batch_018b4.json,legislation_batch_018b5.json,legislation_batch_019a1.json,legislation_batch_019a2.json,legislation_batch_019a3.json,legislation_batch_019a4.json,legislation_batch_019b1.json,legislation_batch_019b2.json,legislation_batch_019b3.json,legislation_batch_020a1.json,legislation_batch_020a2.json,legislation_batch_020a3.json,legislation_batch_020b1.json,legislation_batch_020b2.json,legislation_batch_020b3.json,legislation_batch_020b4.json,legislation_batch_020c1.json,legislation_batch_020c2.json,legislation_batch_020c3.json,legislation_batch_021a1.json,legislation_batch_021a2.json,legislation_batch_021a3.json,legislation_batch_021a4.json,legislation_batch_021b1.json,legislation_batch_022a1.json,legislation_batch_022a2.json,legislation_batch_023a1.json,legislation_batch_023b1.json,legislation_batch_023c1.json,legislation_batch_024a1.json,legislation_batch_024a2.json,legislation_batch_024b1.json,legislation_batch_025a1.json,legislation_batch_025a2.json,legislation_batch_025a3.json,legislation_batch_025_027_retained.json,legislation_batch_028a1.json,legislation_batch_028a2.json,legislation_batch_028b1.json,legislation_batch_028b2.json,legislation_batch_029a1.json,legislation_batch_029a2.json,legislation_batch_029a3.json,legislation_batch_029a4.json,legislation_batch_029b1.json,legislation_batch_029b2.json,legislation_batch_029c1.json,legislation_batch_029c2.json,legislation_batch_029c3.json,legislation_batch_029d1.json,legislation_batch_029d2.json,legislation_batch_030a1.json,legislation_batch_030a2.json,legislation_batch_030a3.json,legislation_batch_030a4.json,legislation_batch_030a5.json,legislation_batch_030a6.json,legislation_batch_030a7.json,legislation_batch_030b1.json,legislation_batch_030b2.json,legislation_batch_030b3.json,legislation_batch_030b4.json,legislation_batch_030b5.json,legislation_batch_031a1.json,legislation_batch_031a2.json,legislation_batch_031a3.json,legislation_batch_031a4.json,legislation_batch_031a5.json,legislation_batch_031b1.json,legislation_batch_031b2.json,legislation_batch_031b3.json,legislation_batch_031b4.json,legislation_batch_031b5.json,legislation_batch_032a1.json,legislation_batch_032a2.json,legislation_batch_032a3.json,legislation_batch_032a4.json,legislation_batch_032a5.json,legislation_batch_032a6.json,legislation_batch_032b1.json,legislation_batch_032b2.json,legislation_batch_032b3.json,legislation_batch_032b4.json,legislation_batch_032b5.json,legislation_batch_032b6.json,legislation_batch_033a1.json,legislation_batch_033a2.json,legislation_batch_033a3.json,legislation_batch_033a4.json,legislation_batch_033a5.json,legislation_batch_033a6.json,legislation_batch_033a7.json,legislation_batch_033b1.json,legislation_batch_033b2.json,legislation_batch_033b3.json,legislation_batch_033b4.json,legislation_batch_033b5.json,legislation_batch_033b6.json,legislation_batch_033b7.json,legislation_batch_033b8.json,legislation_batch_034a1.json,legislation_batch_034a2.json,legislation_batch_034b1.json,legislation_batch_034b2.json,legislation_batch_034b3.json,legislation_batch_034b4.json,legislation_batch_034b5.json,legislation_batch_034b6.json,legislation_batch_034b7.json,legislation_batch_034b8.json,legislation_batch_034b9.json,legislation_batch_034c1.json,legislation_batch_034c2.json,legislation_batch_034c3.json,legislation_batch_034c4.json,legislation_batch_034c5.json,legislation_batch_035a1.json,legislation_batch_035a2.json,legislation_batch_035a3.json,legislation_batch_035a4.json,legislation_batch_035a5.json,legislation_batch_035a6.json,legislation_batch_035a7.json,legislation_batch_035b1.json,legislation_batch_035b2.json,legislation_batch_035b3.json6111",
+  "dataFiles": "legislation.json,legislation_batch_002.json,legislation_batch_003a.json,legislation_batch_003b.json,legislation_batch_004a.json,legislation_batch_004b.json,legislation_batch_004c.json,legislation_batch_004d.json,legislation_batch_005a.json,legislation_batch_006a.json,legislation_batch_007a.json,legislation_batch_007b.json,legislation_batch_008a.json,legislation_batch_008b.json,legislation_batch_008c.json,legislation_batch_009a.json,legislation_batch_009b.json,legislation_batch_009d.json,legislation_batch_009e.json,legislation_batch_009g.json,legislation_batch_009h.json,legislation_batch_010a1.json,legislation_batch_010a2.json,legislation_batch_010b1.json,legislation_batch_010b2.json,legislation_batch_010c1.json,legislation_batch_010d1.json,legislation_batch_010d2.json,legislation_batch_010d3.json,legislation_batch_011a1.json,legislation_batch_011a2.json,legislation_batch_011b1.json,legislation_batch_011b2.json,legislation_batch_011c1.json,legislation_batch_011c2.json,legislation_batch_011d1.json,legislation_batch_011d2.json,legislation_batch_011d3.json,legislation_batch_011e1.json,legislation_batch_011e2.json,legislation_batch_012a1.json,legislation_batch_012a2.json,legislation_batch_012a3.json,legislation_batch_012a4.json,legislation_batch_012b1.json,legislation_batch_012b2.json,legislation_batch_012c1.json,legislation_batch_012d1.json,legislation_batch_012e1.json,legislation_batch_012f1.json,legislation_batch_012g1.json,legislation_batch_013a1.json,legislation_batch_013a2.json,legislation_batch_013a3.json,legislation_batch_014a1.json,legislation_batch_014a2.json,legislation_batch_014a3.json,legislation_batch_014a4.json,legislation_batch_014a5.json,legislation_batch_014a6.json,legislation_batch_014a7.json,legislation_batch_014a8.json,legislation_batch_014a9.json,legislation_batch_015a1.json,legislation_batch_015a2.json,legislation_batch_015a3.json,legislation_batch_016a1.json,legislation_batch_016a2.json,legislation_batch_017a1.json,legislation_batch_017a2.json,legislation_batch_017a3.json,legislation_batch_017a4.json,legislation_batch_017a5.json,legislation_batch_017b1.json,legislation_batch_017b2.json,legislation_batch_017b3.json,legislation_batch_018a1.json,legislation_batch_018a2.json,legislation_batch_018b1.json,legislation_batch_018b2.json,legislation_batch_018b3.json,legislation_batch_018b4.json,legislation_batch_018b5.json,legislation_batch_019a1.json,legislation_batch_019a2.json,legislation_batch_019a3.json,legislation_batch_019a4.json,legislation_batch_019b1.json,legislation_batch_019b2.json,legislation_batch_019b3.json,legislation_batch_020a1.json,legislation_batch_020a2.json,legislation_batch_020a3.json,legislation_batch_020b1.json,legislation_batch_020b2.json,legislation_batch_020b3.json,legislation_batch_020b4.json,legislation_batch_020c1.json,legislation_batch_020c2.json,legislation_batch_020c3.json,legislation_batch_021a1.json,legislation_batch_021a2.json,legislation_batch_021a3.json,legislation_batch_021a4.json,legislation_batch_021b1.json,legislation_batch_022a1.json,legislation_batch_022a2.json,legislation_batch_023a1.json,legislation_batch_023b1.json,legislation_batch_023c1.json,legislation_batch_024a1.json,legislation_batch_024a2.json,legislation_batch_024b1.json,legislation_batch_025a1.json,legislation_batch_025a2.json,legislation_batch_025a3.json,legislation_batch_025_027_retained.json,legislation_batch_028a1.json,legislation_batch_028a2.json,legislation_batch_028b1.json,legislation_batch_028b2.json,legislation_batch_029a1.json,legislation_batch_029a2.json,legislation_batch_029a3.json,legislation_batch_029a4.json,legislation_batch_029b1.json,legislation_batch_029b2.json,legislation_batch_029c1.json,legislation_batch_029c2.json,legislation_batch_029c3.json,legislation_batch_029d1.json,legislation_batch_029d2.json,legislation_batch_030a1.json,legislation_batch_030a2.json,legislation_batch_030a3.json,legislation_batch_030a4.json,legislation_batch_030a5.json,legislation_batch_030a6.json,legislation_batch_030a7.json,legislation_batch_030b1.json,legislation_batch_030b2.json,legislation_batch_030b3.json,legislation_batch_030b4.json,legislation_batch_030b5.json,legislation_batch_031a1.json,legislation_batch_031a2.json,legislation_batch_031a3.json,legislation_batch_031a4.json,legislation_batch_031a5.json,legislation_batch_031b1.json,legislation_batch_031b2.json,legislation_batch_031b3.json,legislation_batch_031b4.json,legislation_batch_031b5.json,legislation_batch_032a1.json,legislation_batch_032a2.json,legislation_batch_032a3.json,legislation_batch_032a4.json,legislation_batch_032a5.json,legislation_batch_032a6.json,legislation_batch_032b1.json,legislation_batch_032b2.json,legislation_batch_032b3.json,legislation_batch_032b4.json,legislation_batch_032b5.json,legislation_batch_032b6.json,legislation_batch_033a1.json,legislation_batch_033a2.json,legislation_batch_033a3.json,legislation_batch_033a4.json,legislation_batch_033a5.json,legislation_batch_033a6.json,legislation_batch_033a7.json,legislation_batch_033b1.json,legislation_batch_033b2.json,legislation_batch_033b3.json,legislation_batch_033b4.json,legislation_batch_033b5.json,legislation_batch_033b6.json,legislation_batch_033b7.json,legislation_batch_033b8.json,legislation_batch_034a1.json,legislation_batch_034a2.json,legislation_batch_034b1.json,legislation_batch_034b2.json,legislation_batch_034b3.json,legislation_batch_034b4.json,legislation_batch_034b5.json,legislation_batch_034b6.json,legislation_batch_034b7.json,legislation_batch_034b8.json,legislation_batch_034b9.json,legislation_batch_034c1.json,legislation_batch_034c2.json,legislation_batch_034c3.json,legislation_batch_034c4.json,legislation_batch_034c5.json,legislation_batch_035a1.json,legislation_batch_035a2.json,legislation_batch_035a3.json,legislation_batch_035a4.json,legislation_batch_035a5.json,legislation_batch_035a6.json,legislation_batch_035a7.json,legislation_batch_035b1.json,legislation_batch_035b2.json,legislation_batch_035b3.json61112",
   "gazetteVerification": {
     "matched": 12,
     "uniquePending": 1038,
