@@ -16,11 +16,12 @@ export function decodeTxt(buffer){
 export function extractMetadata(text,filename){
  const cleanName=filename.replace(/\.txt$/i,'').replace(/_/g,' ').trim();
  const lines=text.split('\n').map(x=>x.trim()).filter(Boolean).slice(0,40);
+ const startType=value=>normalizeArabic(value).replace(/^ال(?=قانون|قرار|مرسوم|لايحة|امر)/,'');
  const pattern=/(?:رقم\s*)?\(?\s*(\d{1,12})\s*\)?\s*(?:لسنة|لسنه|لعام|سنة)\s*\(?\s*(\d{4})\s*\)?/;
- const matchLine=lines.find(x=>/^(?:قانون|قرار|مرسوم|لائحة|امر)/.test(normalizeArabic(x))&&pattern.test(normalizeArabic(x)));
+ const matchLine=lines.find(x=>/^(?:قانون|قرار|مرسوم|لايحة|امر)/.test(startType(x))&&pattern.test(normalizeArabic(x)));
  const heading=matchLine||cleanName;
  const match=normalizeArabic(heading).match(pattern)||normalizeArabic(cleanName).match(pattern);
- const n=normalizeArabic(heading);
+ const n=startType(heading);
  const type=n.startsWith('قرار رئيس الجمهورية')?'قرار رئيس الجمهورية':n.startsWith('قرار رئيس مجلس الوزراء')?'قرار رئيس مجلس الوزراء':n.startsWith('قرار بقانون')?'قرار بقانون':n.startsWith('مرسوم بقانون')?'مرسوم بقانون':n.startsWith('قانون')?'قانون':n.startsWith('قرار')?'قرار':n.startsWith('مرسوم')?'مرسوم':n.startsWith('لايحة')?'لائحة':'تشريع';
  let title=heading;
  if(matchLine&&normalizeArabic(matchLine).endsWith(match?.[2]||'____')){
@@ -32,7 +33,7 @@ export function asCatalogueRecord(row){
  return {...row,source_name:'رفع يدوي TXT',publication_display:'ملف: '+row.file_name,source_url:'',review_status:'pending',legal_status:'غير متحقق',publish_ready:false,country:'EG',acquisition:'رفع يدوي'};
 }
 export function identity(r){
- const type=normalizeArabic(r.legislation_type), num=normalizeArabic(r.law_number).replace(/^0+(?=\d)/,''),year=normalizeArabic(r.law_year);
+ const type=normalizeArabic(r.legislation_type).replace(/^ال(?=قانون$)/,''), num=normalizeArabic(r.law_number).replace(/^0+(?=\d)/,''),year=normalizeArabic(r.law_year);
  return type==='قانون'&&num&&year?'law:'+num+'/'+year:'';
 }
 export function fingerprint(r){return normalizeArabic(r.full_text);}
