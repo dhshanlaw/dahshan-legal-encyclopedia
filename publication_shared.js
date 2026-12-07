@@ -81,6 +81,20 @@ export async function createPublicationClient() {
       }
       return ids;
     },
+    async readTxtImports(){
+      if(!this.signedIn)throw Error('Login required');
+      const result=[];
+      for(let offset=0;;offset+=25){
+        const rows=await req('/rest/v1/encyclopedia_txt_imports?select=id,title,legislation_type,law_number,law_year,full_text,file_name,imported_at&order=imported_at.asc,id.asc&limit=25&offset='+offset,{auth:true});
+        if(!Array.isArray(rows))throw Error('Invalid imported catalogue');
+        result.push(...rows);if(rows.length<25)break;
+      }
+      return result;
+    },
+    async insertTxt(record){
+      if(!this.isAdmin)throw Error('ADMIN_REQUIRED');
+      return req('/rest/v1/encyclopedia_txt_imports?select=id,title,legislation_type,law_number,law_year,full_text,file_name,imported_at',{auth:true,method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(record)});
+    },
     async readWork(){
       if(!this.signedIn)return [];
       const result=[];
