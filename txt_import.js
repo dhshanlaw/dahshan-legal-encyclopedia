@@ -27,10 +27,10 @@ export function extractMetadata(text,filename){
  if(matchLine&&normalizeArabic(matchLine).endsWith(match?.[2]||'____')){
   const next=lines[lines.indexOf(matchLine)+1];if(next&&next.length<220&&!/^(مادة|المادة|رئيس|باسم|بعد الاطلاع)/.test(normalizeArabic(next)))title+=' '+next;
  }
- return {title:title.slice(0,500),legislation_type:type,law_number:match?.[1]||'',law_year:match?.[2]||''};
+ return {title:title.slice(0,500),legislation_type:type,law_number:match?.[1]||'',law_year:match?.[2]||normalizeArabic(heading).match(/(?:لسنة|لسنه|لعام|سنة)\s*(\d{4})/)?.[1]||''};
 }
 export function asCatalogueRecord(row){
- return {...row,source_name:'رفع يدوي TXT',publication_display:'ملف: '+row.file_name,source_url:'',review_status:'pending',legal_status:'غير متحقق',publish_ready:false,country:'EG',acquisition:'رفع يدوي'};
+ return {...row,source_name:/\.xml(?:\s|$)/i.test(row.file_name)?'استيراد XML':'رفع يدوي TXT',publication_display:'ملف: '+row.file_name,source_url:'',review_status:'pending',legal_status:'غير متحقق',publish_ready:false,country:'EG',acquisition:'رفع يدوي'};
 }
 export function identity(r){
  const type=normalizeArabic(r.legislation_type).replace(/^ال(?=قانون$)/,''), num=normalizeArabic(r.law_number).replace(/^0+(?=\d)/,''),year=normalizeArabic(r.law_year);
@@ -42,4 +42,54 @@ export function duplicateIndex(records){
  function add(r){hashes.add(fingerprint(r));const key=identity(r);if(key)laws.add(key);const title=normalizeArabic(r.title);if(title)titles.add(title);}
  for(const r of records)add(r);
  return {add,reason(r){if(hashes.has(fingerprint(r)))return 'النص مكرر';if(identity(r)&&laws.has(identity(r)))return 'رقم القانون وسنته موجودان';if(titles.has(normalizeArabic(r.title)))return 'عنوان التشريع موجود';return '';}};
+}
+
+// Blogger Atom exports contain one law per entry. HTML stays inert and only text is retained.
+export function parseBloggerXml(xml, filename) {
+ if(/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('لا تُقبل تعريفات الكيانات الخارجية في XML');
+ const doc=new DOMParser().parseFromString(xml,'application/xml');
+ const ns='http://www.w3.org/2005/Atom';
+ if(doc.getElementsByTagName('parsererror').length||doc.documentElement.localName!=='feed'||doc.documentElement.namespaceURI!==ns)throw Error('ملف XML غير صالح أو ليس ملف تصدير Atom/Blogger');
+ const entries=Array.from(doc.documentElement.children).filter(e=>e.localName==='entry'&&e.namespaceURI===ns);
+ if(!entries.length)throw Error('لا توجد سجلات في الملف');
+ if(entries.length>10000)throw Error('الحد الأقصى 10000 سجل لكل ملف XML');
+ const read=(entry,tag)=>Array.from(entry.children).find(e=>e.localName===tag&&e.namespaceURI===ns)?.textContent?.trim()||'';
+ return entries.map((entry,i)=>{
+  const name=filename+' — '+(i+1), title=read(entry,'title');
+  try{
+   const categories=Array.from(entry.children).filter(e=>e.localName==='category').map(e=>e.getAttribute('term')||'');
+   const kinds=categories.filter(c=>c.includes('/kind#'));
+   if(kinds.length&&!kinds.some(c=>c.endsWith('/kind#post')))throw Error('تم استبعاد سجل غير منشور تشريعي');
+   const meta=extractMetadata(title,title);
+   const normalizedTitle=normalizeArabic(title);
+   if(!title||(!/^(?:ال)?(?:قانون|قرار|مرسوم|لايحة|امر|دستور)(?:\s|$)/.test(normalizedTitle)))throw Error('العنوان لا يدل على تشريع — تم استبعاده');
+   const raw=read(entry,'content');
+   if(!raw)throw Error('لا يوجد نص للتشريع');
+   const template=document.createElement('template');
+   template.innerHTML=raw;
+   const root=template.content;
+   root.querySelectorAll('script,style,noscript,iframe,object,embed,svg,form,template').forEach(e=>e.remove());
+   // Remove the catalogue metadata above the explicit law body, without changing the law.
+   const bodyHeading=Array.from(root.querySelectorAll('h1,h2,h3,h4')).find(e=>/^نص (?:القانون|التشريع|القرار)$/.test(normalizeArabic(e.textContent)));
+   if(bodyHeading){
+    const range=document.createRange();range.setStartAfter(bodyHeading);range.setEnd(root,root.childNodes.length);
+    const clone=range.cloneContents();root.replaceChildren(clone);
+   }
+   const parts=[];
+   function walk(node){
+    if(node.nodeType===3){parts.push(node.nodeValue);return}
+    if(node.nodeType!==1&&node.nodeType!==11)return;
+    const block=/^(P|DIV|H[1-6]|LI|TR|TABLE|SECTION|ARTICLE|BLOCKQUOTE|PRE|HR|BR)$/i.test(node.nodeName);
+    if(block)parts.push('\n');
+    for(const child of node.childNodes)walk(child);
+    if(block)parts.push('\n');else if(/^(TD|TH)$/i.test(node.nodeName))parts.push(' | ');
+   }
+   walk(root);
+   const text=parts.join('').replace(/\u00a0/g,' ').replace(/\r\n?/g,'\n').split('\n').map(l=>l.trim()).join('\n').replace(/\n{3,}/g,'\n\n').trim();
+   if(!text||!/[\u0600-\u06ff]/.test(text)||text.includes('\uFFFD'))throw Error('نص التشريع فارغ أو غير مقروء');
+   if(new TextEncoder().encode(text).length>2097152)throw Error('نص التشريع يتجاوز 2 ميجابايت');
+   if(normalizedTitle.startsWith('دستور'))meta.legislation_type='دستور';
+   return {name,record:{...meta,title:title.slice(0,500),full_text:text,file_name:(filename.slice(0,230)+' — '+(i+1)).slice(0,255)}};
+  }catch(e){return {name: title ? name+' — '+title : name,error:e.message}}
+ });
 }
