@@ -95,6 +95,10 @@ export async function createPublicationClient() {
       if(!this.isAdmin)throw Error('ADMIN_REQUIRED');
       return req('/rest/v1/encyclopedia_txt_imports?select=id,title,legislation_type,law_number,law_year,full_text,file_name,imported_at',{auth:true,method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(record)});
     },
+    async readStaffStats(){
+      if(!this.signedIn)throw Error('Login required');
+      return req('/rest/v1/rpc/encyclopedia_staff_publication_stats',{auth:true,method:'POST',body:'{}'});
+    },
     async readWork(){
       if(!this.signedIn)return [];
       const result=[];
