@@ -95,6 +95,16 @@ export async function createPublicationClient() {
       if(!this.isAdmin)throw Error('ADMIN_REQUIRED');
       return req('/rest/v1/encyclopedia_txt_imports?select=id,title,legislation_type,law_number,law_year,full_text,file_name,imported_at',{auth:true,method:'POST',headers:{Prefer:'return=representation'},body:JSON.stringify(record)});
     },
+    async readAutoQueue(){
+      if(!this.isAdmin)throw Error('ADMIN_REQUIRED');
+      const result=[];
+      for(let offset=0;;offset+=500){
+        const rows=await req('/rest/v1/encyclopedia_auto_queue?select=legislation_id,title,legislation_type,law_number,law_year,imported_at,state,blogger_url,note,updated_at,published_at&order=imported_at.desc.nullslast,legislation_id.asc&limit=500&offset='+offset,{auth:true});
+        if(!Array.isArray(rows))throw Error('Invalid automation queue');
+        result.push(...rows);if(rows.length<500)break;
+      }
+      return result;
+    },
     async readStaffStats(){
       if(!this.signedIn)throw Error('Login required');
       return req('/rest/v1/rpc/encyclopedia_staff_publication_stats',{auth:true,method:'POST',body:'{}'});
