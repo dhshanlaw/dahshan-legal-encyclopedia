@@ -6,7 +6,7 @@
 <header><div class="wrap"><div><h1>منظومة النشر التلقائي</h1><p>موسوعة الدهشان القانونية · مساحة مستقلة عن عمل الموظفين</p></div><a href="./">العودة للموسوعة ←</a></div></header>
 <main>
 <section id="login" class="panel login"><h2>دخول الإدارة</h2><p class="muted">هذه المساحة مخصصة للإدارة فقط. استخدم حساب الموسوعة المعتمد.</p><form id="form"><label for="email">البريد الإلكتروني</label><input id="email" type="email" required autocomplete="username"><label for="password">كلمة المرور</label><input id="password" type="password" required autocomplete="current-password"><button class="primary" id="loginButton" disabled>جارٍ الاتصال…</button></form><p id="error" role="alert"></p></section>
-<section id="workspace" hidden><div class="notice"><strong>طابور مستقل:</strong> تظهر هنا التشريعات المضافة عبر استيراد TXT وXML تلقائيًا. لا تغير هذه الصفحة سجلات الموظفين أو حجوزاتهم أو أرشيفهم. المنشورات المؤكدة تظهر في الأرشيف الخاص، والمطابق للموقع سابقًا يُسجل في قائمة المكررات. الإدراج في الطابور ليس إثباتًا للمطابقة الرسمية للنص.</div>
+<section id="workspace" hidden><div class="notice"><strong>طابور مستقل:</strong> تظهر هنا جميع تشريعات الفهرس الأساسي والتشريعات المضافة عبر استيراد TXT وXML تلقائيًا، وتُدمج السجلات بحسب معرف التشريع دون المساس بمصدرها. لا تغير هذه الصفحة سجلات الموظفين أو حجوزاتهم أو أرشيفهم. المنشورات المؤكدة تظهر في الأرشيف الخاص، والمطابق للموقع سابقًا يُسجل في قائمة المكررات. الإدراج في الطابور ليس إثباتًا للمطابقة الرسمية للنص.</div>
 <div class="notice"><strong>حالة الربط:</strong> طابور الموسوعة يعمل، لكن جدولة إرسال التشريعات إلى Blogger لم تُفعّل بعد. الأرشيف لا يسجل منشورًا إلا بعد تأكيد نشره.</div>
 <div class="stats"><div class="stat"><small>إجمالي الطابور</small><strong id="total">—</strong></div><div class="stat"><small>بانتظار النشر</small><strong id="pending">—</strong></div><div class="stat good"><small>أرشيف النشر الآلي</small><strong id="published">—</strong></div><div class="stat"><small>موجود سابقًا</small><strong id="duplicate">—</strong></div><div class="stat warn"><small>قيد التنفيذ / تحتاج مراجعة</small><strong id="attention">—</strong></div></div>
 <section class="panel"><div class="toolbar"><h2 style="margin:0;flex:1;font-size:19px">متابعة التشريعات</h2><button id="refresh">تحديث الآن</button><button id="logout">تسجيل الخروج</button></div><p class="muted" id="message" role="status" aria-live="polite">جارٍ قراءة الطابور…</p>
@@ -15,14 +15,62 @@
 <div class="table-wrap"><table><thead><tr><th>التشريع</th><th>تاريخ الإضافة</th><th>الحالة</th><th>رابط المنشور</th><th>آخر تحديث</th></tr></thead><tbody id="rows"></tbody></table></div><p class="empty" id="empty" hidden>لا توجد تشريعات في هذه القائمة.</p><div class="footer"><span id="shown" class="muted"></span><button id="more" hidden>عرض المزيد</button></div></section></section></main><footer>مكتب الدهشان للمحاماة والاستشارات القانونية</footer>
 <script type="module">
 import {createPublicationClient} from './publication_shared.js?v=auto-queue-20261209-1';
+import {cleanTitle} from './txt_import.js?v=20261208-title-clean-1';
 const $=id=>document.getElementById(id);let client=null,records=[],filter='pending',limit=50,busy=false,timer=null,epoch=0;
+let staticCache=new Map(),catalogueSignature='',catalogueChecked=0;
 const labels={pending:'متاح للنشر',publishing:'قيد التنفيذ',published:'تم النشر آليًا',duplicate:'موجود سابقًا',error:'تحتاج مراجعة'};
 const date=v=>v?new Date(v).toLocaleString('ar-EG',{timeZone:'Africa/Cairo',dateStyle:'short',timeStyle:'short'}):'—';
 const norm=v=>String(v??'').toLowerCase().replace(/[\u064b-\u065f\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[٠-٩]/g,c=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(c)));
 function node(tag,value){const n=document.createElement(tag);if(value!==undefined)n.textContent=value;return n}
-function render(){const c={pending:0,publishing:0,published:0,duplicate:0,error:0};for(const r of records)if(Object.hasOwn(c,r.state))c[r.state]++;$('total').textContent=records.length;$('pending').textContent=c.pending;$('published').textContent=c.published;$('duplicate').textContent=c.duplicate;$('attention').textContent=c.publishing+c.error;const q=norm($('search').value.trim());const list=records.filter(r=>(filter==='all'||r.state===filter||(filter==='attention'&&['publishing','error'].includes(r.state)))&&(!q||norm([r.title,r.law_number,r.law_year,r.legislation_type].join(' ')).includes(q))).sort((a,b)=>($('sort').value==='old'?1:-1)*((Date.parse(a.imported_at)||0)-(Date.parse(b.imported_at)||0)));const frag=document.createDocumentFragment();for(const r of list.slice(0,limit)){const tr=node('tr'),title=node('td');title.append(node('strong',r.title),node('div',[r.legislation_type,r.law_number,r.law_year].filter(Boolean).join(' · ')));title.lastChild.className='muted';if(r.note){const n=node('div',r.note);n.className='muted';title.append(n)}const status=node('td'),badge=node('span',labels[r.state]||'غير محدد');badge.className='badge '+r.state;status.append(badge);const url=node('td','—');try{const u=new URL(r.blogger_url);if(u.protocol==='https:'&&u.hostname==='www.yahyadhshan.com'){const a=node('a','عرض المنشور ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';url.replaceChildren(a)}}catch{}tr.append(title,node('td',date(r.imported_at)),status,url,node('td',date(r.published_at||r.updated_at)));frag.append(tr)}$('rows').replaceChildren(frag);$('empty').hidden=list.length!==0;$('more').hidden=list.length<=limit;$('shown').textContent='عرض '+Math.min(limit,list.length)+' من '+list.length;}
-function logout(){epoch++;clearInterval(timer);timer=null;client?.logout();records=[];$('rows').replaceChildren();$('workspace').hidden=true;$('login').hidden=false;$('error').textContent='';$('password').value='';$('loginButton').disabled=false;$('loginButton').textContent='دخول'}
-async function refresh(){if(!client?.signedIn){if(!$('workspace').hidden)logout();return}if(busy||!client.isAdmin)return;busy=true;const e=epoch;$('refresh').disabled=true;try{const data=await client.readAutoQueue();if(e!==epoch||!client.isAdmin)return;records=data;render();$('message').textContent='آخر تحديث: '+date(new Date())+' · تتحدث القائمة تلقائيًا كل دقيقة.'}catch(err){if(e===epoch){$('message').textContent='تعذر تحديث الطابور. البيانات السابقة قد تكون غير محدثة.';if(!client.signedIn)logout()}}finally{busy=false;$('refresh').disabled=false}}
+function render(){const c={pending:0,publishing:0,published:0,duplicate:0,error:0};for(const r of records)if(Object.hasOwn(c,r.state))c[r.state]++;$('total').textContent=records.length;$('pending').textContent=c.pending;$('published').textContent=c.published;$('duplicate').textContent=c.duplicate;$('attention').textContent=c.publishing+c.error;const q=norm($('search').value.trim());const list=records.filter(r=>(filter==='all'||r.state===filter||(filter==='attention'&&['publishing','error'].includes(r.state)))&&(!q||norm([r.title,r.law_number,r.law_year,r.legislation_type].join(' ')).includes(q))).sort((a,b)=>($('sort').value==='old'?1:-1)*((Date.parse(a.imported_at)||0)-(Date.parse(b.imported_at)||0)));const frag=document.createDocumentFragment();for(const r of list.slice(0,limit)){const tr=node('tr'),title=node('td');title.append(node('strong',r.title),node('div',[r.legislation_type,r.law_number,r.law_year,r.source].filter(Boolean).join(' · ')));title.lastChild.className='muted';if(r.note){const n=node('div',r.note);n.className='muted';title.append(n)}const status=node('td'),badge=node('span',labels[r.state]||'غير محدد');badge.className='badge '+r.state;status.append(badge);const url=node('td','—');try{const u=new URL(r.blogger_url);if(u.protocol==='https:'&&u.hostname==='www.yahyadhshan.com'){const a=node('a','عرض المنشور ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';url.replaceChildren(a)}}catch{}tr.append(title,node('td',date(r.imported_at)),status,url,node('td',date(r.published_at||r.updated_at)));frag.append(tr)}$('rows').replaceChildren(frag);$('empty').hidden=list.length!==0;$('more').hidden=list.length<=limit;$('shown').textContent='عرض '+Math.min(limit,list.length)+' من '+list.length;}
+function logout(){epoch++;clearInterval(timer);timer=null;client?.logout();records=[];staticCache.clear();catalogueSignature='';catalogueChecked=0;$('rows').replaceChildren();$('workspace').hidden=true;$('login').hidden=false;$('error').textContent='';$('password').value='';$('loginButton').disabled=false;$('loginButton').textContent='دخول'}
+async function readJSON(path){
+  const res=await fetch('./'+path,{cache:'no-cache',signal:AbortSignal.timeout(30000)});
+  if(!res.ok)throw Error('تعذر تحميل '+path);
+  return res.json();
+}
+async function readCatalogue(e){
+  const files=await readJSON('legislation_manifest.json');
+  if(!Array.isArray(files)||!files.length||new Set(files).size!==files.length||!files.every(f=>typeof f==='string'&&/^legislation(?:_[A-Za-z0-9]+)*\.json$/.test(f)))throw Error('فهرس غير صالح');
+  const report=await readJSON('collection_report.json').catch(()=>null);
+  const signature=JSON.stringify([files,report]);
+  const renew=signature!==catalogueSignature||Date.now()-catalogueChecked>15*60*1000;
+  const next=new Map();let position=0,finished=0;
+  const errors=[];
+  async function worker(){
+    while(position<files.length){
+      const path=files[position++];
+      if(e!==epoch||!client?.isAdmin)return;
+      try{
+        let chunk=!renew?staticCache.get(path):null;
+        if(!chunk){
+          const raw=await readJSON(path);
+          if(!Array.isArray(raw)||!raw.length||!raw.every(r=>r&&typeof r.id==='string'&&r.id&&typeof r.full_text==='string'&&r.full_text))throw Error('ملف غير صالح');
+          chunk=raw.map(r=>({legislation_id:r.id,title:cleanTitle(r.title),legislation_type:r.legislation_type,law_number:r.law_number,law_year:r.law_year,imported_at:null,state:'pending',source:'الفهرس الأساسي'}));
+        }
+        next.set(path,chunk);
+      }catch{errors.push(path)}
+      finally{finished++;if(e===epoch&&renew)$('message').textContent='جارٍ قراءة الفهرس الأساسي: '+finished+' / '+files.length+' ملفًا…';}
+    }
+  }
+  await Promise.all(Array.from({length:Math.min(8,files.length)},worker));
+  if(e!==epoch||!client?.isAdmin)throw Error('انتهت الجلسة');
+  if(errors.length)throw Error('تعذر تحميل '+errors.length+' من ملفات الفهرس؛ لم يتم احتساب طابور جزئي.');
+  staticCache=next;catalogueSignature=signature;if(renew)catalogueChecked=Date.now();
+  const map=new Map();
+  for(const path of files)for(const row of next.get(path))if(!map.has(row.legislation_id))map.set(row.legislation_id,row);
+  return map;
+}
+function mergeQueue(catalogue,dbRows){
+  const result=new Map(catalogue);let imports=0;
+  for(const row of dbRows){
+    const existing=result.get(row.legislation_id);
+    if(row.imported_at)imports++;
+    result.set(row.legislation_id,{...existing,...row,title:cleanTitle(row.title||existing?.title||''),source:row.imported_at?'استيراد TXT / XML':existing?.source||'الأرشيف المستقل'});
+  }
+  return {rows:[...result.values()],imports};
+}
+async function refresh(){if(!client?.signedIn){if(!$('workspace').hidden)logout();return}if(busy||!client.isAdmin)return;busy=true;const e=epoch;$('refresh').disabled=true;try{const [catalogue,data]=await Promise.all([readCatalogue(e),client.readAutoQueue()]);if(e!==epoch||!client.isAdmin)return;const merged=mergeQueue(catalogue,data);records=merged.rows;render();$('message').textContent='الفهرس الأساسي: '+catalogue.size+' · المستورد: '+merged.imports+' · الإجمالي بعد الدمج: '+records.length+' · آخر تحديث: '+date(new Date());}catch(err){if(e===epoch){$('message').textContent='تعذر تحديث الطابور الكامل. لم يتم احتساب بيانات ناقصة؛ حاول التحديث مرة أخرى.';if(!client.signedIn)logout()}}finally{busy=false;$('refresh').disabled=false}}
 $('form').onsubmit=async e=>{e.preventDefault();if(!client)return;const password=$('password').value;$('password').value='';$('loginButton').disabled=true;$('error').textContent='';try{await client.login($('email').value,password);if(!client.isAdmin){client.logout();throw Error('ADMIN_REQUIRED')}epoch++;$('login').hidden=true;$('workspace').hidden=false;await refresh();timer=setInterval(refresh,60000)}catch(e){$('error').textContent='تعذر الدخول. يلزم حساب إدارة نشط للموسوعة.'}finally{$('loginButton').disabled=false;$('loginButton').textContent='دخول'}};
 document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;limit=50;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()});$('search').oninput=$('sort').onchange=()=>{limit=50;render()};$('more').onclick=()=>{limit+=50;render()};$('refresh').onclick=refresh;$('logout').onclick=logout;document.addEventListener('visibilitychange',()=>{if(!document.hidden)void refresh()});
 try{client=await createPublicationClient();if(!client)throw Error('Missing configuration');$('loginButton').disabled=false;$('loginButton').textContent='دخول'}catch{$('error').textContent='تعذر الاتصال بالموسوعة. أعد تحميل الصفحة.'}
