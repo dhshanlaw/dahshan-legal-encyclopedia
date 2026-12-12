@@ -81,15 +81,21 @@ export async function createPublicationClient() {
       }
       return ids;
     },
-    async readTxtImports(){
+    async readTxtImports(metadataOnly=false){
       if(!this.signedIn)throw Error('Login required');
-      const result=[];
-      for(let offset=0;;offset+=25){
-        const rows=await req('/rest/v1/encyclopedia_txt_imports?select=id,title,legislation_type,law_number,law_year,full_text,file_name,imported_at&order=imported_at.asc,id.asc&limit=25&offset='+offset,{auth:true});
+      const result=[],pageSize=metadataOnly?500:25,fields='id,title,legislation_type,law_number,law_year,file_name,imported_at'+(metadataOnly?'':',full_text');
+      for(let offset=0;;offset+=pageSize){
+        const rows=await req('/rest/v1/encyclopedia_txt_imports?select='+fields+'&order=imported_at.asc,id.asc&limit='+pageSize+'&offset='+offset,{auth:true});
         if(!Array.isArray(rows))throw Error('Invalid imported catalogue');
-        result.push(...rows);if(rows.length<25)break;
+        result.push(...rows);if(rows.length<pageSize)break;
       }
       return result;
+    },
+    async readTxtRecord(id){
+      if(!this.signedIn)throw Error('Login required');
+      const rows=await req('/rest/v1/encyclopedia_txt_imports?select=id,title,legislation_type,law_number,law_year,full_text,file_name,imported_at&id=eq.'+encodeURIComponent(id),{auth:true});
+      if(!Array.isArray(rows)||rows.length!==1||!rows[0].full_text)throw Error('Missing text');
+      return rows[0];
     },
     async insertTxt(record){
       if(!this.isAdmin)throw Error('ADMIN_REQUIRED');

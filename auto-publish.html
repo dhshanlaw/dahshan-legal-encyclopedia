@@ -15,6 +15,7 @@
 <div class="table-wrap"><table><thead><tr><th>التشريع</th><th>تاريخ الإضافة</th><th>الحالة</th><th>رابط المنشور</th><th>آخر تحديث</th></tr></thead><tbody id="rows"></tbody></table></div><p class="empty" id="empty" hidden>لا توجد تشريعات في هذه القائمة.</p><div class="footer"><span id="shown" class="muted"></span><button id="more" hidden>عرض المزيد</button></div></section></section></main><footer>مكتب الدهشان للمحاماة والاستشارات القانونية</footer>
 <script type="module">
 import {createPublicationClient} from './publication_shared.js?v=auto-queue-20261209-1';
+import {readLightCatalogue,mapLimited} from './light_catalogue.js?v=1';
 import {cleanTitle,categoryOf} from './txt_import.js?v=20261212-categories-1';
 const $=id=>document.getElementById(id);let client=null,records=[],filter='pending',limit=50,busy=false,timer=null,epoch=0;
 let staticCache=new Map(),catalogueSignature='',catalogueChecked=0;
@@ -30,36 +31,13 @@ async function readJSON(path){
   return res.json();
 }
 async function readCatalogue(e){
-  const files=await readJSON('legislation_manifest.json');
-  if(!Array.isArray(files)||!files.length||new Set(files).size!==files.length||!files.every(f=>typeof f==='string'&&/^legislation(?:_[A-Za-z0-9]+)*\.json$/.test(f)))throw Error('فهرس غير صالح');
-  const report=await readJSON('collection_report.json').catch(()=>null);
-  const signature=JSON.stringify([files,report]);
-  const renew=signature!==catalogueSignature||Date.now()-catalogueChecked>15*60*1000;
-  const next=new Map();let position=0,finished=0;
-  const errors=[];
-  async function worker(){
-    while(position<files.length){
-      const path=files[position++];
-      if(e!==epoch||!client?.isAdmin)return;
-      try{
-        let chunk=!renew?staticCache.get(path):null;
-        if(!chunk){
-          const raw=await readJSON(path);
-          if(!Array.isArray(raw)||!raw.length||!raw.every(r=>r&&typeof r.id==='string'&&r.id&&typeof r.full_text==='string'&&r.full_text))throw Error('ملف غير صالح');
-          chunk=raw.map(r=>({legislation_id:r.id,title:cleanTitle(r.title),legislation_type:r.legislation_type,law_number:r.law_number,law_year:r.law_year,imported_at:null,state:'pending',source:'الفهرس الأساسي'}));
-        }
-        next.set(path,chunk);
-      }catch{errors.push(path)}
-      finally{finished++;if(e===epoch&&renew)$('message').textContent='جارٍ قراءة الفهرس الأساسي: '+finished+' / '+files.length+' ملفًا…';}
-    }
-  }
-  await Promise.all(Array.from({length:Math.min(8,files.length)},worker));
-  if(e!==epoch||!client?.isAdmin)throw Error('انتهت الجلسة');
-  if(errors.length)throw Error('تعذر تحميل '+errors.length+' من ملفات الفهرس؛ لم يتم احتساب طابور جزئي.');
-  staticCache=next;catalogueSignature=signature;if(renew)catalogueChecked=Date.now();
-  const map=new Map();
-  for(const path of files)for(const row of next.get(path))if(!map.has(row.legislation_id))map.set(row.legislation_id,row);
-  return map;
+ const files=await readJSON('legislation_manifest.json');const signature=JSON.stringify(files);
+ if(!Array.isArray(files)||!files.length||!files.every(f=>/^legislation(?:_[A-Za-z0-9]+)*\.json$/.test(f)))throw Error('Invalid manifest');
+ if(signature===catalogueSignature&&staticCache.size&&Date.now()-catalogueChecked<15*60*1000)return staticCache;
+ let rows;
+ try{rows=await readLightCatalogue(readJSON,files)}catch(e){rows=(await mapLimited(files,async f=>{const raw=await readJSON(f);if(!Array.isArray(raw))throw Error('Invalid source');return raw.map(({id,title,legislation_type,law_number,law_year})=>({id,title,legislation_type,law_number,law_year}))})).flat()}
+ if(e!==epoch||!client?.isAdmin)throw Error('Session expired');
+ staticCache=new Map(rows.map(r=>[r.id,{legislation_id:r.id,title:cleanTitle(r.title),legislation_type:r.legislation_type,law_number:r.law_number,law_year:r.law_year,imported_at:null,state:'pending',source:'الفهرس الأساسي'}]));catalogueSignature=signature;catalogueChecked=Date.now();return staticCache;
 }
 function mergeQueue(catalogue,dbRows){
   const result=new Map(catalogue);let imports=0;

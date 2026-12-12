@@ -60,9 +60,9 @@ export function identity(r){
 export function fingerprint(r){return normalizeArabic(r.full_text);}
 export function duplicateIndex(records){
  const hashes=new Set(), laws=new Set(), titles=new Set();
- function add(r){hashes.add(fingerprint(r));const key=identity(r);if(key)laws.add(key);const title=categoryOf(r)+':'+normalizeArabic(cleanTitle(r.title));if(title)titles.add(title);}
+ function add(r){if(r.full_text)hashes.add(fingerprint(r));const key=identity(r);if(key)laws.add(key);const title=categoryOf(r)+':'+normalizeArabic(cleanTitle(r.title));if(title)titles.add(title);}
  for(const r of records)add(r);
- return {add,reason(r){if(hashes.has(fingerprint(r)))return 'النص مكرر';if(identity(r)&&laws.has(identity(r)))return 'رقم القانون وسنته موجودان';if(categoryOf(r)===categories[0]&&titles.has(categoryOf(r)+':'+normalizeArabic(cleanTitle(r.title))))return 'عنوان التشريع موجود';return '';}};
+ return {add,reason(r){if(r.full_text&&hashes.has(fingerprint(r)))return 'النص مكرر';if(identity(r)&&laws.has(identity(r)))return 'رقم القانون وسنته موجودان';if(categoryOf(r)===categories[0]&&titles.has(categoryOf(r)+':'+normalizeArabic(cleanTitle(r.title))))return 'عنوان التشريع موجود';return '';}};
 }
 
 // Blogger Atom exports contain one law per entry. HTML stays inert and only text is retained.
