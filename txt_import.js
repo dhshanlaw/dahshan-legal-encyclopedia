@@ -66,6 +66,15 @@ export function duplicateIndex(records){
 }
 
 // Blogger Atom exports contain one law per entry. HTML stays inert and only text is retained.
+// Judicial case numbers and judicial years differ from calendar years.
+export function judicialMetadata(title,labels=[]){
+ const n=normalizeArabic(title);
+ const numbered=n.match(/^(?:ال)?(?:دعوي|طعن|حكم|قضية|قضيه|منازعة|منازعه)\s*(?:رقم\s*)?(\d{1,12})\s*(?:لسنة|لسنه|سنة)\s*(\d{1,4})(?:[\s-]|$)/);
+ const judicial=!!numbered||/^(?:ال)?(?:حكم|طعن)(?:\s|$)/.test(n)||labels.some(label=>/احكام (?:محاكم|المحكمة)|احكام قضائية/.test(normalizeArabic(label)));
+ if(!judicial)return null;
+ const date=n.match(/(?:^|[\s-])(?:\d{1,2})[-/](?:\d{1,2})[-/](\d{4})(?:\s|$)/);
+ return {legislation_type:'حكم قضائي',law_number:numbered?.[1]||'',law_year:date?.[1]||''};
+}
 export function parseBloggerXml(xml, filename) {
  if(/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('لا تُقبل تعريفات الكيانات الخارجية في XML');
  const doc=new DOMParser().parseFromString(xml,'application/xml');
@@ -81,9 +90,9 @@ export function parseBloggerXml(xml, filename) {
    const categories=Array.from(entry.children).filter(e=>e.localName==='category').map(e=>e.getAttribute('term')||'');
    const kinds=categories.filter(c=>c.includes('/kind#'));
    if(kinds.length&&!kinds.some(c=>c.endsWith('/kind#post')))throw Error('تم استبعاد سجل غير منشور تشريعي');
-   const meta=extractMetadata(title,title);
+   const meta=extractMetadata(title,title);const judicial=judicialMetadata(title,categories);if(judicial)Object.assign(meta,judicial);
    const normalizedTitle=normalizeArabic(title);
-   if(!title||(!/^(?:ال)?(?:قانون|قرار|مرسوم|لايحة|امر|حكم|طعن|دستور)(?:\s|$)/.test(normalizedTitle)))throw Error('العنوان لا يدل على تشريع — تم استبعاده');
+   if(!title||(!judicial&&!/^(?:ال)?(?:قانون|قرار|مرسوم|لايحة|امر|حكم|طعن|دستور)(?:\s|$)/.test(normalizedTitle)))throw Error('العنوان لا يدل على تشريع — تم استبعاده');
    const raw=read(entry,'content');
    if(!raw)throw Error('لا يوجد نص للتشريع');
    const template=document.createElement('template');
